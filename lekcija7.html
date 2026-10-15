@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 7 — Esej | Etika 4. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .teme-lista { display: grid; gap: 10px; margin: 18px 0; }
+  .tema {
+    display: block; width: 100%; text-align: left; cursor: pointer;
+    padding: 14px 16px; border-radius: 10px; border: 1px solid #d6dedd; background: #fff;
+    font: inherit; color: inherit; line-height: 1.45;
+  }
+  .tema:hover { border-color: #1f8a80; }
+  .tema.aktivan { border-color: #1f8a80; background: #e8f4f2; }
+  .tema small { display: block; margin-top: 4px; opacity: .7; }
+  .odabrana { font-weight: 600; margin: 0 0 10px; }
+  .provjera label { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; cursor: pointer; }
+  .provjera input { margin-top: 5px; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 4. razred</a>
+    <nav>
+      <a href="#zadatak">Zadatak</a>
+      <a href="#teme">Teme</a>
+      <a href="#struktura">Struktura</a>
+      <a href="#kriteriji">Kriteriji</a>
+      <a href="#pisanje">Predaja</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 7 &middot; Zadatak</span>
+    <h1>Kratki esej</h1>
+    <p class="lead">Šest lekcija, puno velikih pitanja. Sad je red na tebi: odaberi jedno pitanje i
+    <strong>obrani svoj odgovor</strong> argumentima.</p>
+    <svg class="puls" viewBox="0 0 340 28" fill="none" aria-hidden="true">
+      <path d="M0 14h110l10-11 12 22 11-22 9 11h68l8-7 9 14 8-7h95" stroke="#1f8a80" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <h2 id="zadatak">1. Zadatak</h2>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Ukratko</span>
+    <p><strong>Što:</strong> argumentativni esej na jednu od ponuđenih tema.</p>
+    <p><strong>Opseg:</strong> 400&ndash;600 riječi.</p>
+    <p><strong>Mora sadržavati:</strong> jasnu tezu, barem dva argumenta, jedan protuargument i odgovor na njega,
+    te barem jedan pojam ili autora iz naših lekcija.</p>
+    <p style="margin-bottom:0"><strong>Ne smije:</strong> biti prepričavanje lekcije ili epizode.
+    Epizodu smiješ spomenuti kao primjer, ali esej je o <em>pitanju</em>, ne o crtiću.</p>
+  </div>
+
+
+  <hr class="razdjelnik">
+
+  <h2 id="teme">2. Odaberi temu</h2>
+  <p>Klikni na temu koja te zanima.</p>
+
+  <div class="teme-lista" id="teme-lista"></div>
+  <p class="odabrana" id="odabrana-tema">Tema još nije odabrana.</p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="struktura">3. Kako izgleda dobar esej</h2>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">1&#65039;&#8419;</span>
+      <h3>Uvod</h3>
+      <p>Jedan primjer ili pitanje koje uvlači čitatelja. Zatim <strong>teza</strong>: jedna rečenica u kojoj
+      kažeš što tvrdiš. <em>(oko 80 riječi)</em></p>
+    </div>
+    <div class="card">
+      <span class="ikona">2&#65039;&#8419;</span>
+      <h3>Argumenti</h3>
+      <p>Dva odlomka, u svakom <strong>jedan argument</strong> s obrazloženjem i primjerom. Ovdje spomeni
+      pojam ili autora iz lekcija. <em>(oko 250 riječi)</em></p>
+    </div>
+    <div class="card">
+      <span class="ikona">3&#65039;&#8419;</span>
+      <h3>Protuargument</h3>
+      <p>Najjači argument <strong>protiv</strong> tvoje teze, pošteno iznesen. Zatim tvoj odgovor na njega.
+      <em>(oko 120 riječi)</em></p>
+    </div>
+    <div class="card">
+      <span class="ikona">4&#65039;&#8419;</span>
+      <h3>Zaključak</h3>
+      <p>Ponovi tezu drugim riječima i reci <strong>što iz nje slijedi</strong>. Nema novih argumenata.
+      <em>(oko 60 riječi)</em></p>
+    </div>
+  </div>
+
+  <details class="akordeon">
+    <summary>Primjer dobre i loše teze</summary>
+    <p><strong>Loše:</strong> „U ovom eseju pisat ću o eutanaziji.&ldquo; (To je tema, ne teza.)</p>
+    <p><strong>Loše:</strong> „Eutanazija ima svoje prednosti i mane.&ldquo; (Ne tvrdi ništa.)</p>
+    <p style="margin-bottom:0"><strong>Dobro:</strong> „Pravo na odbijanje liječenja treba poštovati, ali to ne znači
+    da liječnik ima dužnost aktivno skratiti život.&ldquo; (Jasno, sporno, može se braniti.)</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>Pet čestih pogrešaka</summary>
+    <p><strong>1. „Svatko ima pravo na svoje mišljenje.&ldquo;</strong> Ima, ali esej traži <em>razloge</em> za mišljenje.</p>
+    <p><strong>2. Slamnati čovjek.</strong> Protuargument napisan tako slabo da ga je lako srušiti.</p>
+    <p><strong>3. Definicija iz rječnika kao uvod.</strong> „Prema rječniku, sloboda je&hellip;&ldquo; Dosadno je.</p>
+    <p><strong>4. Pitanja bez odgovora.</strong> Retorička pitanja nisu argument.</p>
+    <p style="margin-bottom:0"><strong>5. Zaključak „na kraju, svatko odlučuje sam&ldquo;.</strong> Time poništiš cijeli esej.</p>
+  </details>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kriteriji">4. Kriteriji ocjenjivanja</h2>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead><tr><th>Kriterij</th><th>Što se gleda</th><th>Bodovi</th></tr></thead>
+      <tbody>
+        <tr><th>Teza</th><td>Jasna, sporna, u uvodu</td><td>0&ndash;4</td></tr>
+        <tr><th>Argumenti</th><td>Barem dva, obrazložena, s primjerima</td><td>0&ndash;8</td></tr>
+        <tr><th>Protuargument</th><td>Pošteno iznesen i odgovoren</td><td>0&ndash;4</td></tr>
+        <tr><th>Pojmovi</th><td>Točna upotreba pojma ili autora iz lekcija</td><td>0&ndash;4</td></tr>
+        <tr><th>Jezik i struktura</th><td>Odlomci, povezanost, pravopis, opseg</td><td>0&ndash;4</td></tr>
+        <tr><th>Ukupno</th><td>&nbsp;</td><td><strong>24</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Ljestvica: 21&ndash;24 odličan (5), 17&ndash;20 vrlo dobar (4), 13&ndash;16 dobar (3), 9&ndash;12 dovoljan (2).</p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="pisanje">5. Prije predaje</h2>
+  <p>Esej se piše rukom. Prije nego što ga predaš, prođi ovaj popis.</p>
+
+  <div class="kutija definicija provjera">
+    <span class="nadnaslov">Prije predaje</span>
+    <label><input type="checkbox"> Teza je jedna jasna rečenica u uvodu.</label>
+    <label><input type="checkbox"> Imam dva argumenta, svaki u svom odlomku.</label>
+    <label><input type="checkbox"> Iznio/iznijela sam najjači protuargument i odgovorio/odgovorila na njega.</label>
+    <label><input type="checkbox"> Upotrijebio/upotrijebila sam barem jedan pojam ili autora iz lekcija.</label>
+    <label><input type="checkbox"> Esej ima 400&ndash;600 riječi (otprilike dvije stranice rukom pisanog teksta).</label>
+    <label><input type="checkbox"> Pročitao/pročitala sam ga naglas barem jednom.</label>
+  </div>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 7 &middot; Kratki esej &middot; Etika, 4. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+const teme = [
+  {t:"Treba li uređivanje gena kod ljudi dopustiti samo za liječenje bolesti, ili i za poboljšanje?", l:"Lekcija 1 i 3 · CRISPR, liječenje i poboljšanje"},
+  {t:"Je li izumitelj odgovoran za zlo koje drugi naprave njegovim izumom?", l:"Lekcija 2 · tehnologija i odgovornost"},
+  {t:"Dugujemo li išta generacijama koje se još nisu rodile?", l:"Lekcija 2 · Jonas"},
+  {t:"Bismo li bili bolji ljudi da možemo ukloniti strah, krivnju i tugu?", l:"Lekcija 3 · čovjek bez mana"},
+  {t:"Jesmo li odgovorni za nepravdu u lancu proizvodnje stvari koje kupujemo?", l:"Lekcija 4 · strukturna nepravda"}
+];
+
+const lista = document.getElementById('teme-lista');
+const odabrana = document.getElementById('odabrana-tema');
+const KLJUC_TEMA = 'etika4-esej-tema-v2';
+
+function spremi(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function ucitaj(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+function odaberi(i){
+  lista.querySelectorAll('.tema').forEach((b, j) => b.classList.toggle('aktivan', i === j));
+  odabrana.textContent = 'Tema: ' + teme[i].t;
+  spremi(KLJUC_TEMA, String(i));
+}
+
+teme.forEach((x, i) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'tema';
+  b.innerHTML = '<strong>' + (i+1) + '.</strong> ' + x.t + '<small>' + x.l + '</small>';
+  b.addEventListener('click', () => odaberi(i));
+  lista.appendChild(b);
+});
+
+
+
+const ti = ucitaj(KLJUC_TEMA);
+if (ti !== null && teme[Number(ti)]) odaberi(Number(ti));
+</script>
+
+</body>
+</html>
