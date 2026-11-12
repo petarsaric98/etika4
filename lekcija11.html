@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 11 — Deset pitanja budućnosti | Etika 4. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .teme-lista { display: grid; gap: 10px; margin: 18px 0; }
+  .tema {
+    display: grid; grid-template-columns: 2.2rem 1fr; gap: 12px; align-items: start;
+    width: 100%; text-align: left; cursor: pointer;
+    padding: 14px 16px; border-radius: 10px; border: 1px solid #d6dedd; background: #fff;
+    font: inherit; color: inherit; line-height: 1.45;
+  }
+  .tema:hover { border-color: #1f8a80; }
+  .tema.aktivan { border-color: #1f8a80; background: #e8f4f2; }
+  .tema .ik { font-size: 1.5rem; line-height: 1.2; }
+  .tema small { display: block; margin-top: 4px; opacity: .7; }
+  .detalj[hidden] { display: none; }
+  .detalj h3 { margin-top: 0; }
+  .detalj ul { margin: 8px 0 0; padding-left: 20px; }
+  .detalj li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 4. razred</a>
+    <nav>
+      <a href="#zadatak">Zadatak</a>
+      <a href="#teme">Teme</a>
+      <a href="#kako">Kako obraditi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 11 &middot; Zadatak</span>
+    <h1>Deset pitanja budućnosti</h1>
+    <p class="lead">Klonovi, čipovi u mozgu, svijest u oblaku, mamuti koji se vraćaju. Ono što je donedavno bila
+    znanstvena fantastika danas je u laboratorijima. <strong>Odaberi jedno pitanje i odluči što misliš, i zašto.</strong></p>
+    <svg class="puls" viewBox="0 0 340 28" fill="none" aria-hidden="true">
+      <path d="M0 14h110l10-11 12 22 11-22 9 11h68l8-7 9 14 8-7h95" stroke="#1f8a80" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <h2 id="zadatak">1. Zadatak</h2>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Ukratko</span>
+    <p><strong>Što:</strong> odaberi jednu od deset tema i obradi je kao etičko pitanje.</p>
+    <p><strong>Mora sadržavati:</strong> kratko objašnjenje o čemu je riječ (činjenice), barem dva argumenta za i dva
+    protiv, svoj jasan stav s obrazloženjem te barem jedan pojam ili autora iz naših lekcija.</p>
+    <p style="margin-bottom:0"><strong>Oblik</strong> (esej, izlaganje ili debata u paru) i rok dogovaramo na satu.
+    Ako pišeš esej, vrijede upute i kriteriji iz <a href="lekcija7.html">7. lekcije</a>.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="teme">2. Odaberi temu</h2>
+  <p>Klikni na temu i ispod popisa pojavit će se pitanja za razmišljanje i lekcije koje ti mogu pomoći.</p>
+
+  <div class="teme-lista" id="teme-lista"></div>
+
+  <div class="kutija definicija detalj" id="detalj" hidden>
+    <span class="nadnaslov" id="detalj-nad">Odabrana tema</span>
+    <h3 id="detalj-naslov"></h3>
+    <p id="detalj-opis"></p>
+    <p style="margin-bottom:0"><strong>Pitanja za razmišljanje:</strong></p>
+    <ul id="detalj-pitanja"></ul>
+    <p style="margin:12px 0 0"><strong>Pomoć iz lekcija:</strong> <span id="detalj-lekcije"></span></p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kako">3. Kako obraditi etičko pitanje</h2>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">1&#65039;&#8419;</span>
+      <h3>Činjenice</h3>
+      <p>Prvo objasni <strong>što je moguće</strong> danas, a što je još fantastika. Etička rasprava o nečemu što ne
+      razumiješ brzo postane nagađanje.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">2&#65039;&#8419;</span>
+      <h3>Vrijednosti u sukobu</h3>
+      <p>Koje se dvije vrijednosti ovdje sudaraju? Npr. <strong>sloboda i sigurnost</strong>, <strong>život i
+      dostojanstvo</strong>, <strong>napredak i odgovornost</strong>. Imenuj ih.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">3&#65039;&#8419;</span>
+      <h3>Najjači argumenti</h3>
+      <p>Iznesi <strong>najjači</strong> argument druge strane, ne najslabiji. Ako ga ne možeš iznijeti tako da se
+      onaj tko tako misli složi s tobom, još ga ne razumiješ.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">4&#65039;&#8419;</span>
+      <h3>Tvoj stav</h3>
+      <p>Odluči i obrazloži. Smiješ reći „da, ali uz uvjete&ldquo;, ali navedi <strong>koje</strong> uvjete. „Svatko
+      odlučuje sam&ldquo; nije stav, nego izbjegavanje odgovora.</p>
+    </div>
+  </div>
+
+  <div class="kutija nacelo">
+    <span class="nadnaslov">Korisno pitanje za svaku temu</span>
+    <p style="margin-bottom:0">Razlikuj <strong>može li se</strong> od <strong>smije li se</strong> (2. lekcija). Gotovo
+    sve ove tehnologije prije ili kasnije bit će moguće. Pitanje etike nije hoće li ih biti, nego <em>pod kojim
+    uvjetima, za koga i tko će snositi odgovornost</em>.</p>
+  </div>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 11 &middot; Deset pitanja budućnosti &middot; Etika, 4. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+const teme = [
+  {ik:"&#128017;", t:"Je li ispravno klonirati čovjeka?",
+   opis:"Ovca Dolly klonirana je 1996., a danas tvrtke u svijetu za novac kloniraju i kućne ljubimce. Kloniranje čovjeka gotovo je svugdje zabranjeno. Treba li tako i ostati?",
+   p:["Bi li klon bio ista osoba kao original, ili samo nešto poput jednojajčanog blizanca rođenog kasnije?",
+      "Smiju li roditelji klonirati dijete koje su izgubili? Što bi to značilo za klonirano dijete?",
+      "Je li drugačije klonirati ljude radi dobivanja stanica za liječenje nego radi rađanja djeteta?"],
+   l:"Lekcija 1 (bioetika), 3 (osobni identitet, Sandel), 10 (kopija nije original)"},
+
+  {ik:"&#129302;", t:"Biste li si ugradili čip u mozak?",
+   opis:"Ljudi već imaju ugrađene srčane stimulatore i kohlearne implantate, a 2024. prvi je pacijent s mozgom povezanim s računalom mislima pomicao kursor. Sutra bi čip mogao pamtiti umjesto nas, prevoditi jezike ili spajati nas s internetom.",
+   p:["Gdje je granica između liječenja (paraliziran čovjek ponovno komunicira) i poboljšanja (zdrav čovjek pamti više)?",
+      "Tko bi imao pristup podacima iz tvog mozga? Bi li ih mogli čitati poslodavac ili država?",
+      "Ako bi svi u razredu imali čip, bi li ti mogao/mogla ostati bez njega?"],
+   l:"Lekcija 3 (liječenje i poboljšanje), 8 (neuroprava, implantat), 2 (tehnologija i odgovornost)"},
+
+  {ik:"&#9729;&#65039;", t:"Biste li prenijeli svoju svijest na računalo da živite vječno?",
+   opis:"Neki znanstvenici i poduzetnici vjeruju da će jednom biti moguće skenirati mozak i „prenijeti&ldquo; čovjekov um u računalo, gdje bi mogao živjeti beskonačno. Danas je to još fantastika, ali novac u takva istraživanja već se ulaže.",
+   p:["Bi li to bio ti ili samo kopija koja misli da je ti? Što bi se dogodilo s tobom „originalom&ldquo;?",
+      "Bi li vječni život imao smisla? Bi li nam išta bilo važno da nikad ne umremo?",
+      "Tko bi bio vlasnik servera na kojem živiš? Što ako prestaneš plaćati?"],
+   l:"Lekcija 10 (osobni identitet, Locke), 6 (sreća i smisao), 3 (čovjek bez mana)"},
+
+  {ik:"&#129504;", t:"Biste li izbrisali svoje najbolnije sjećanje?",
+   opis:"Znanstvenici istražuju lijekove koji slabe emocionalnu snagu traumatskih sjećanja, primjerice kod vojnika i žrtava nesreća. Zamisli da možeš izbrisati najgori dan u životu.",
+   p:["Bi li bez tog sjećanja bio/bila ista osoba? Jesu li nas oblikovala i loša iskustva?",
+      "Što ako sjećanje uključuje nepravdu koju ti je netko nanio, ili koju si ti nanio/nanijela drugome?",
+      "Treba li to dopustiti samo kod teških trauma ili svakome tko želi?"],
+   l:"Lekcija 8 (pristanak na zaborav), 3 (strah, krivnja i tuga), 10 (identitet)"},
+
+  {ik:"&#128172;", t:"Može li umjetna inteligencija biti pravi prijatelj?",
+   opis:"Milijuni ljudi svakodnevno razgovaraju s chatbotovima koji glume prijatelje ili partnere. Uvijek su dostupni, nikad ne kritiziraju i pamte sve što si im rekao/rekla.",
+   p:["Je li prijateljstvo moguće s nekim tko ne može reći „ne&ldquo; i nema vlastite potrebe?",
+      "Može li takav prijatelj pomoći usamljenima, ili ih udaljava od stvarnih ljudi?",
+      "Tko zarađuje na tome što ti je AI prijatelj, i što to znači za ono što ti govori?"],
+   l:"Lekcija 9 (Aristotelova tri prijateljstva, autentičnost), 10 (odnos koji ne zna reći „ne&ldquo;)"},
+
+  {ik:"&#128138;", t:"Je li varanje uzeti tabletu za pamet prije ispita?",
+   opis:"Neki studenti uzimaju lijekove namijenjene liječenju poremećaja pažnje kako bi bolje učili, iako su zdravi. Zamisli tabletu koja je potpuno sigurna i za koncentraciju na maturi.",
+   p:["Je li to drugačije od kave, instrukcija ili tihe sobe za učenje?",
+      "Bi li bilo pravedno prema onima koji si tabletu ne mogu priuštiti ili je ne žele uzeti?",
+      "Bi li ocjena i dalje govorila nešto o tebi, ili o tableti?"],
+   l:"Lekcija 3 (liječenje i poboljšanje, Sandel), 1 (pravednost)"},
+
+  {ik:"&#129405;", t:"Biste li zauvijek živjeli u savršenoj virtualnoj stvarnosti?",
+   opis:"Zamisli simulaciju u kojoj sve ide po tvojoj želji: uspjeh, ljubav, avanture. Iznutra se ne razlikuje od stvarnosti. Jednom kad uđeš, nećeš znati da si u simulaciji.",
+   p:["Je li važno samo kako se osjećamo, ili i to je li ono što doživljavamo stvarno?",
+      "Bi li uspjeh u simulaciji vrijedio jednako kao stvarni uspjeh?",
+      "Bi li bilo drugačije da u simulaciju pozoveš i ljude koje voliš?"],
+   l:"Lekcija 6 (Nozickov stroj iskustva, Mill, sreća ili sloboda)"},
+
+  {ik:"&#129443;", t:"Treba li oživjeti izumrle vrste, poput mamuta?",
+   opis:"Tvrtke već rade na vraćanju izumrlih vrsta pomoću genetskog inženjerstva. Jedna je 2025. objavila da je uzgojila genetski izmijenjene vukove nalik davno izumrlom „strašnom vuku&ldquo;.",
+   p:["Imamo li dužnost vratiti vrste koje je čovjek istrijebio?",
+      "Gdje bi mamut živio i bi li bio sretan kao jedini svoje vrste?",
+      "Ne bi li bilo pametnije taj novac uložiti u spašavanje vrsta koje danas izumiru?"],
+   l:"Lekcija 4 (moralni krug, ekološka etika), 2 (može li se i smije li se, buduće generacije)"},
+
+  {ik:"&#129470;", t:"Je li u redu maltretirati robota?",
+   opis:"Postoje roboti nalik psima, djeci i ljudima koji reagiraju na dodir, „cvile&ldquo; kad ih se udari i traže pažnju. Danas ne osjećaju ništa. Ali ljudima ih je teško udariti.",
+   p:["Ako robot ne osjeća bol, je li pogrešno udarati ga? Što to govori o onome tko udara?",
+      "Kant je tvrdio da onaj tko je okrutan prema životinjama postaje okrutan i prema ljudima. Vrijedi li to i za robote?",
+      "Kad bi jednog dana roboti stvarno mogli osjećati, bi li trebali imati prava?"],
+   l:"Lekcija 4 (tko se računa, moralni krug), 9 (dostojanstvo i cijena)"},
+
+  {ik:"&#9203;", t:"Biste li htjeli živjeti 200 godina?",
+   opis:"Istraživači proučavaju zašto stanice stare i kako taj proces usporiti. Zamisli lijek koji ti omogućuje da živiš 200 godina, zdrav i mlad.",
+   p:["Bi li dug život bio bolji život, ili bi izgubio dio vrijednosti jer više ne bi bio ograničen?",
+      "Što ako bi si lijek mogli priuštiti samo bogati? Što bi to značilo za nejednakost?",
+      "Što bi se dogodilo s mladima, poslovima, mirovinama i planetom kad nitko ne bi odlazio?"],
+   l:"Lekcija 1 (pravednost u raspodjeli), 2 (buduće generacije, Jonas), 3 (čovjek bez mana)"}
+];
+
+const lista = document.getElementById('teme-lista');
+const detalj = document.getElementById('detalj');
+const KLJUC_TEMA = 'etika4-teme-buducnosti-v1';
+
+function spremi(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+function ucitaj(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+function odaberi(i){
+  lista.querySelectorAll('.tema').forEach((b, j) => b.classList.toggle('aktivan', i === j));
+  const x = teme[i];
+  document.getElementById('detalj-nad').textContent = 'Tema ' + (i+1);
+  document.getElementById('detalj-naslov').innerHTML = x.t;
+  document.getElementById('detalj-opis').innerHTML = x.opis;
+  document.getElementById('detalj-pitanja').innerHTML = x.p.map(q => '<li>' + q + '</li>').join('');
+  document.getElementById('detalj-lekcije').innerHTML = x.l;
+  detalj.hidden = false;
+  spremi(KLJUC_TEMA, String(i));
+}
+
+teme.forEach((x, i) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'tema';
+  b.innerHTML = '<span class="ik">' + x.ik + '</span><span><strong>' + (i+1) + '.</strong> ' + x.t +
+    '<small>' + x.l + '</small></span>';
+  b.addEventListener('click', () => {
+    odaberi(i);
+    detalj.scrollIntoView({behavior:'smooth', block:'nearest'});
+  });
+  lista.appendChild(b);
+});
+
+const ti = ucitaj(KLJUC_TEMA);
+if (ti !== null && teme[Number(ti)]) odaberi(Number(ti));
+</script>
+
+</body>
+</html>
