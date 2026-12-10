@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 13 — Skupština o GMO-u | Etika 4. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .tvrdnja .gumbi{flex-wrap:wrap}
+  .uloga-wrap{display:grid;gap:16px}
+  .uloga{background:var(--bijela);border:2px solid var(--tirkiz);border-radius:var(--radius);padding:22px 24px;
+    box-shadow:var(--sjena);animation:pojavi .3s ease}
+  .uloga .tko{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+  .uloga .tko span{font-size:2.4rem;line-height:1}
+  .uloga h3{margin:0}
+  .uloga .podnaslov{font-size:.85rem;color:var(--siva)}
+  .uloga dl{margin:12px 0 0;display:grid;gap:10px}
+  .uloga dt{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--tirkiz)}
+  .uloga dd{margin:2px 0 0}
+  .gumbi-red{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .btn.sek{background:transparent;color:var(--duboka);border:2px solid var(--duboka);padding:9px 18px}
+  .btn.sek:hover{background:var(--duboka);color:#fff}
+  .sat{font-family:var(--serif);font-size:2.2rem;font-weight:700;color:var(--duboka);font-variant-numeric:tabular-nums;min-width:5ch}
+  .sat.kraj{color:#c9553f}
+  .glasanje{display:grid;gap:12px}
+  .prijedlog{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--bijela);
+    border:1px solid var(--pijesak-tamni);border-radius:12px;padding:14px 16px}
+  .prijedlog .slovo{width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;font-weight:700;
+    background:var(--duboka);color:#fff}
+  .prijedlog .traka{height:8px;border-radius:999px;background:var(--pijesak-tamni);overflow:hidden;margin-top:8px}
+  .prijedlog .traka span{display:block;height:100%;background:var(--tirkiz);width:0;transition:width .3s ease}
+  .prijedlog .brojac{display:flex;align-items:center;gap:8px}
+  .prijedlog .brojac b{font-size:1.4rem;min-width:2ch;text-align:center;color:var(--duboka)}
+  .prijedlog .brojac button{font:inherit;cursor:pointer;width:2.2rem;height:2.2rem;border-radius:50%;
+    border:2px solid var(--pijesak-tamni);background:var(--pijesak)}
+  .prijedlog .brojac button:hover{border-color:var(--tirkiz)}
+  @media(max-width:560px){.prijedlog{grid-template-columns:auto 1fr}.prijedlog .brojac{grid-column:1/-1;justify-content:flex-end}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 4. razred</a>
+    <nav>
+      <a href="#sto">Što je GMO?</a>
+      <a href="#mitovi">Činjenica ili mit</a>
+      <a href="#primjeri">Primjeri</a>
+      <a href="#skupstina">Skupština</a>
+      <a href="#argumenti">Argumenti</a>
+      <a href="#kviz">Kviz</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 13</span>
+    <h1>Skupština o GMO-u</h1>
+    <p class="lead">Danas niste učenici, nego <strong>građanska skupština</strong>. Vlada vas je slučajno izabrala da
+    odlučite smije li genetski modificirana hrana na hrvatska polja i stolove. Svatko od vas dobit će ulogu, a na kraju
+    se glasa. <strong>Odlučuje argument, ne glasnoća.</strong></p>
+    <svg class="puls" viewBox="0 0 340 28" fill="none" aria-hidden="true">
+      <path d="M0 14h110l10-11 12 22 11-22 9 11h68l8-7 9 14 8-7h95" stroke="#1f8a80" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Za profesora na zamjeni · 45 minuta</span>
+    <h3>Sat koji se vodi sam</h3>
+    <p>Ne treba prethodno znanje iz biologije. Potrebni su projektor i papir; mobiteli nisu nužni.</p>
+    <ol style="margin:0;padding-left:1.2rem">
+      <li><strong>8 min:</strong> Zajedno pročitajte odjeljak 1 i riješite „Činjenica ili mit?” na projektoru (razred glasa dizanjem ruke).</li>
+      <li><strong>5 min:</strong> Prođite četiri primjera iz stvarnog svijeta (odjeljak 3).</li>
+      <li><strong>4 min:</strong> Podijelite razred u 8 skupina (ili parova). Svakoj skupini klikom dodijelite jednu ulogu (odjeljak 4) i zapišite je na ploču.</li>
+      <li><strong>8 min:</strong> Pokrenite štopericu. Skupine pripremaju jedan argument od najviše 60 sekundi.</li>
+      <li><strong>12 min:</strong> Svaka skupina izlaže. Predsjednik skupštine (Ministarstvo, uloga 8) vodi raspravu.</li>
+      <li><strong>5 min:</strong> Glasanje o četiri prijedloga i kratka analiza: koje su vrste argumenata pobijedile (odjeljak 5).</li>
+      <li><strong>3 min:</strong> Kviz, ako ostane vremena, ili za domaću zadaću.</li>
+    </ol>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ishodi učenja</span>
+    <p style="margin-bottom:0">Nakon lekcije trebaš moći: objasniti što je <strong>genetski modificirani organizam</strong> i
+    po čemu se razlikuje od klasičnog oplemenjivanja i genomskog uređivanja; razlikovati <strong>znanstvene tvrdnje</strong> od
+    <strong>vrijednosnih</strong>; prepoznati <strong>naturalističku pogrešku</strong> u argumentu „to nije prirodno”; primijeniti
+    <strong>načelo opreza</strong>; raspraviti pitanja <strong>pravednosti</strong> (patenti, glad u svijetu) i
+    <strong>prava na izbor</strong> (označavanje); te obrazložiti vlastiti stav u javnoj raspravi.</p>
+  </div>
+
+  <h2 id="sto">1. Što je zapravo GMO?</h2>
+  <p>Ljudi mijenjaju biljke i životinje već deset tisuća godina. Divlja teosinta imala je klip veličine palca, a
+  kukuruz koji danas jedemo nastao je stoljetnim odabirom. Pitanje nije <em>mijenjamo li</em> organizme, nego
+  <strong>kako, koliko brzo i tko o tome odlučuje</strong>.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🌾</span>
+      <h3>Klasično oplemenjivanje</h3>
+      <p>Križanje biljaka iste ili srodne vrste i odabir najboljih potomaka. Sporo je: nova sorta nastaje 10 do 15 godina.
+      Ne smatra se GMO-om.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">☢️</span>
+      <h3>Mutageneza</h3>
+      <p>Sjeme se izlaže zračenju ili kemikalijama kako bi nastale nasumične mutacije, pa se odabiru korisne. Tako su
+      nastale i neke sorte crvenog grejpa i tisuće sorti u svijetu. U EU se <strong>ne označava</strong> kao GMO.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🧬</span>
+      <h3>Transgeni GMO</h3>
+      <p>U organizam se unosi gen iz <strong>druge vrste</strong>. Na primjer, gen iz bakterije koji biljci daje otpornost na
+      štetnike. To je „klasični” GMO o kojem se najviše raspravlja.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">✂️</span>
+      <h3>Genomsko uređivanje</h3>
+      <p>Alatima poput CRISPR-a (sjeti se 1. lekcije) precizno se mijenja postojeći gen biljke, često bez unošenja tuđeg gena.
+      EU za takve biljke (tzv. <em>nove genomske tehnike</em>) priprema blaža pravila.</p>
+    </div>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ključni pojam</span>
+    <h3>Genetski modificirani organizam (GMO)</h3>
+    <p style="margin-bottom:0">Organizam čiji je genetski materijal promijenjen na način koji se ne događa prirodnim
+    razmnožavanjem ili rekombinacijom, najčešće unošenjem gena iz druge vrste. U Europskoj uniji hrana koja sadrži više od
+    <strong>0,9 %</strong> odobrenog GM sastojka mora to imati napisano na deklaraciji.</p>
+  </div>
+
+  <h2 id="mitovi">2. Činjenica, mit ili sporno?</h2>
+  <p>Prije rasprave razdvojimo ono što znanost može izmjeriti od onoga o čemu se odlučuje vrijednostima. Za svaku
+  tvrdnju odaberi odgovor.</p>
+  <div class="sort-igra" id="igra"></div>
+  <p class="rezultat" id="rez-igra"></p>
+
+  <div class="kutija nacelo">
+    <span class="nadnaslov">Važno za raspravu</span>
+    <p style="margin-bottom:0">Primijeti da su tvrdnje označene kao <strong>„sporno”</strong> uglavnom <em>vrijednosne</em>:
+    o pravednosti, moći i riziku koji smo spremni prihvatiti. Znanost može reći što je <em>sigurno</em>, ali ne može sama
+    odlučiti što je <em>pravedno</em>. Sjeti se Humeova zakona iz 2. lekcije: iz onoga što <em>jest</em> ne slijedi
+    automatski ono što <em>treba</em>.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="primjeri">3. Četiri priče iz stvarnog svijeta</h2>
+
+  <ul class="crta">
+    <li><span class="god">Havaji, 1998.</span> Virus prstenaste pjegavosti gotovo je uništio havajske plantaže papaje.
+    Znanstvenici su razvili GM papaju otpornu na virus i spasili uzgoj. Danas je velik dio havajske papaje genetski
+    modificiran. <strong>Za:</strong> riješen stvaran problem. <strong>Pitanje:</strong> što ako Japan, glavni kupac, ne želi GM voće?</li>
+
+    <li><span class="god">Filipini, 2021.</span> <strong>Zlatna riža</strong> sadrži beta-karoten, od kojeg tijelo stvara vitamin A.
+    Prema Svjetskoj zdravstvenoj organizaciji, zbog nedostatka vitamina A svake godine oslijepi 250 000 do 500 000 djece. Filipini
+    su 2021. odobrili njezin uzgoj, ali je sud 2024. obustavio komercijalni uzgoj nakon tužbe udruga za zaštitu okoliša.
+    <strong>Pitanje:</strong> tko snosi odgovornost ako se riža <em>ne</em> sadi?</li>
+
+    <li><span class="god">SAD, 2013.</span> Vrhovni sud presudio je da poljoprivrednik Vernon Bowman nije smio sijati sjeme
+    koje je sam uzgojio iz patentirane GM soje tvrtke Monsanto. Sjeme se mora kupovati svake godine. <strong>Pitanje:</strong>
+    smije li netko biti vlasnik sjemena, temelja ljudske prehrane?</li>
+
+    <li><span class="god">Hrvatska, 2015.</span> Hrvatska je iskoristila mogućnost iz europske direktive i zabranila uzgoj GM usjeva
+    na cijelom svom području. Ipak, velik dio stočne hrane u EU, pa i kod nas, dolazi od uvezene GM soje, pa meso i mlijeko često
+    potječu od životinja hranjenih GM hranom. <strong>Pitanje:</strong> je li to dosljedno?</li>
+  </ul>
+
+  <hr class="razdjelnik">
+
+  <h2 id="skupstina">4. Građanska skupština</h2>
+  <p>Građanske skupštine stvarno postoje. U Irskoj je između 2016. i 2018. stotinu nasumično izabranih građana mjesecima
+  raspravljalo o teškim pitanjima, slušalo stručnjake i dalo preporuke parlamentu. Danas je na redu vaš razred.</p>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Pitanje skupštine</span>
+    <h3 style="margin-bottom:.4rem">Kakva bi trebala biti hrvatska politika prema GM hrani u idućih deset godina?</h3>
+    <p style="margin-bottom:0">Pravila: svaka skupina ima <strong>60 sekundi</strong> za izlaganje. Argument mora sadržavati barem
+    jednu <strong>činjenicu</strong> i jednu <strong>vrijednost</strong>. Napadamo argumente, nikad ljude. Nakon svih izlaganja
+    svatko glasa za jedan prijedlog, ali <em>kao građanin, ne kao uloga</em>.</p>
+  </div>
+
+  <h3>Korak 1: izvucite uloge</h3>
+  <div class="gumbi-red">
+    <button class="btn" type="button" id="btnUloga">🎭 Izvuci nasumičnu ulogu</button>
+    <button class="btn sek" type="button" id="btnSve">Prikaži sve uloge</button>
+  </div>
+  <div class="uloga-wrap" id="uloge" style="margin-top:16px"></div>
+
+  <h3>Korak 2: priprema</h3>
+  <div class="gumbi-red">
+    <span class="sat" id="sat">8:00</span>
+    <button class="btn" type="button" id="satStart">▶ Pokreni</button>
+    <button class="btn sek" type="button" data-min="8">8 min</button>
+    <button class="btn sek" type="button" data-min="1">1 min (izlaganje)</button>
+  </div>
+
+  <h3>Korak 3: glasanje</h3>
+  <p>Profesor upisuje broj glasova klikom na + i −.</p>
+  <div class="glasanje" id="glasanje"></div>
+  <p class="rezultat" id="rez-glas"></p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="argumenti">5. Koji je argument pobijedio?</h2>
+  <p>Nakon glasanja pogledajte koje su vrste argumenata bile najuvjerljivije. Svaka pripada drugoj etičkoj tradiciji.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">📊</span>
+      <h3>Posljedice</h3>
+      <p><strong>Utilitarizam:</strong> što donosi najviše dobra najvećem broju ljudi? Veći prinosi, manje pesticida, manje
+      slijepe djece, ali i rizici za okoliš. Treba izračunati obje strane.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🛑</span>
+      <h3>Oprez</h3>
+      <p><strong>Načelo opreza</strong> i <strong>Hans Jonas</strong> (2. lekcija): kad su moguće posljedice nepovratne, teret
+      dokaza je na onome tko uvodi novost. Prigovor: i <em>neuvođenje</em> ima posljedice, primjerice za djecu bez vitamina A.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">⚖️</span>
+      <h3>Pravednost</h3>
+      <p>Tko ima koristi, a tko snosi rizik? Patenti mogu poljoprivrednike učiniti ovisnima o nekoliko korporacija. Ali GM
+      usjevi mogu biti i javni, bez patenta, kao zlatna riža.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🌿</span>
+      <h3>„Nije prirodno”</h3>
+      <p>Najčešći i najslabiji argument. To je <strong>naturalistička pogreška</strong>: iz toga što je nešto prirodno ne slijedi
+      da je dobro (i otrovne gljive su prirodne), a ni kukuruz ni krava nisu „prirodni” u divljem smislu.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🏷️</span>
+      <h3>Pravo na izbor</h3>
+      <p><strong>Autonomija</strong> potrošača: čak i ako je proizvod siguran, ljudi imaju pravo znati što jedu i odlučiti iz
+      vlastitih razloga, vjerskih, etičkih ili ekoloških. Zato postoji označavanje.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🔬</span>
+      <h3>Znanstveni konsenzus</h3>
+      <p>Svjetska zdravstvena organizacija navodi da GM hrana na međunarodnom tržištu prolazi procjenu sigurnosti i da vjerojatno
+      ne predstavlja rizik za zdravlje. Ali „sigurno za jesti” ne odgovara na pitanja o okolišu, moći i pravednosti.</p>
+    </div>
+  </div>
+
+  <div class="slucaj">
+    <span class="broj">Dilema za kraj</span>
+    <h3>Dvostruki standard?</h3>
+    <p>Hrvatska zabranjuje uzgoj GM kukuruza, a dopušta da se uvezenom GM sojom hrane svinje čije meso jedemo. Bez uvoza
+    bi meso bilo znatno skuplje.</p>
+    <div class="izbor" id="izbor-dvostruko">
+      <button data-k="a">Licemjerno je. Ili je GM hrana prihvatljiva ili nije.</button>
+      <button data-k="b">Razumno je. Uzgoj i jedenje nose različite rizike.</button>
+      <button data-k="c">Kompromis je. Politika ne mora biti savršeno dosljedna.</button>
+    </div>
+    <div class="odgovor" id="odg-dvostruko"></div>
+    <div class="sukob"><span>Dosljednost</span><span>vs.</span><span>Cijena hrane</span><span>vs.</span><span>Zaštita okoliša</span></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kviz">6. Provjera znanja</h2>
+  <div class="kviz" id="kviz-blok"></div>
+  <p class="rezultat" id="rez-kviz"></p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Zadaci</span>
+    <h3>Odaberi jedan</h3>
+    <p><strong>1. Preporuka skupštine.</strong> Napiši službenu preporuku skupštine Vladi (8&ndash;10 rečenica): što ste
+    odlučili, zašto, i što poručujete onima koji su glasali drukčije.</p>
+    <p><strong>2. Deklaracija.</strong> Pronađi kod kuće ili u trgovini tri proizvoda s oznakom „bez GMO-a” ili s GM sastojkom.
+    Što ta oznaka govori kupcu, a što prešućuje?</p>
+    <p style="margin-bottom:0"><strong>3. Zlatna riža.</strong> Jesu li udruge koje su sudom zaustavile uzgoj zlatne riže na
+    Filipinima postupile moralno ispravno? Obrazloži uz pomoć barem dvije vrste argumenata iz odjeljka 5.</p>
+  </div>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 13 &middot; Skupština o GMO-u &middot; Etika, 4. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+/* ---------- činjenica ili mit ---------- */
+const tvrdnje = [
+  {t:"„GM hrana koja je danas na tržištu dokazano uzrokuje rak.”", odg:"mit",
+   obj:"Nijedno pouzdano istraživanje to nije pokazalo. Poznati francuski rad iz 2012. koji je to tvrdio povučen je iz časopisa 2013. zbog metodoloških problema. Velike znanstvene ustanove (npr. Nacionalna akademija znanosti SAD-a, 2016.) nisu našle dokaze da je odobrena GM hrana opasnija od obične."},
+  {t:"„Neke sorte crvenog grejpa nastale su izlaganjem zračenju, a ne smatraju se GMO-om.”", odg:"cinj",
+   obj:"Točno. Mutageneza zračenjem koristi se od sredine 20. stoljeća i ne podliježe pravilima za GMO. Granica između „prirodnog” i „umjetnog” nije tako jasna kako se čini."},
+  {t:"„Na nekim su poljima nastali korovi otporni na herbicid koji se koristi uz GM usjeve.”", odg:"cinj",
+   obj:"Točno. Pretjerano korištenje istog herbicida (glifosata) uz otporne usjeve dovelo je do otpornih korova, osobito u SAD-u. To je stvaran ekološki problem, ali posljedica načina uporabe, ne samog gena."},
+  {t:"„Siromašni svijet treba GM usjeve da bi se iskorijenila glad.”", odg:"sporno",
+   obj:"Sporno. Glad ima mnogo uzroka: siromaštvo, ratovi, raspodjela, rasipanje hrane. GM usjevi mogu pomoći u nekim slučajevima (otpornost na sušu, vitamini), ali nisu čarobno rješenje. Odgovor ovisi i o vrijednostima."},
+  {t:"„U Europskoj uniji hrana s više od 0,9 % GM sastojka mora biti označena.”", odg:"cinj",
+   obj:"Točno. To je jedno od najstrožih pravila o označavanju na svijetu."},
+  {t:"„Nije u redu da privatna tvrtka ima patent na sjeme.”", odg:"sporno",
+   obj:"Sporno, jer je vrijednosna tvrdnja. Jedni kažu da bez patenta nitko ne bi ulagao u istraživanje, drugi da hrana ne smije biti ničije vlasništvo. Znanost tu ne može presuditi, nego treba etička rasprava."},
+  {t:"„GM hrana nije prirodna, dakle je loša.”", odg:"mit",
+   obj:"Ovo je naturalistička pogreška: „prirodno” nije isto što i „dobro”. Otrovne gljive su prirodne, a cjepiva nisu. O GM hrani treba suditi po stvarnim posljedicama i vrijednostima, a ne po etiketi „prirodno”."}
+];
+const igra = document.getElementById('igra');
+const IZBORI = [['cinj','ČINJENICA'],['mit','MIT'],['sporno','SPORNO']];
+let tocnihI = 0, odgovorenoI = 0;
+tvrdnje.forEach(x => {
+  const red = document.createElement('div');
+  red.className = 'tvrdnja';
+  red.innerHTML = '<div class="t">' + x.t + '</div><div class="gumbi tri">' +
+    IZBORI.map(p => '<button data-v="' + p[0] + '">' + p[1] + '</button>').join('') + '</div><div class="povratna"></div>';
+  igra.appendChild(red);
+  red.querySelectorAll('.gumbi button').forEach(b => {
+    b.addEventListener('click', () => {
+      if (red.dataset.gotovo) return;
+      red.dataset.gotovo = "1";
+      b.classList.add('odabran');
+      const dobro = b.dataset.v === x.odg;
+      red.classList.add(dobro ? 'tocno' : 'netocno');
+      const p = red.querySelector('.povratna');
+      const naziv = IZBORI.find(i => i[0] === x.odg)[1];
+      p.innerHTML = (dobro ? '&#9989; Točno. ' : '&#10060; Bolji odgovor: <strong>' + naziv + '</strong>. ') + x.obj;
+      p.classList.add('vidljiv');
+      odgovorenoI++; if (dobro) tocnihI++;
+      if (odgovorenoI === tvrdnje.length) {
+        document.getElementById('rez-igra').textContent = 'Rezultat: ' + tocnihI + ' / ' + tvrdnje.length +
+          (tocnihI === tvrdnje.length ? ' — spremni ste za skupštinu.' : ' — zapamti: činjenice se mjere, a o spornim pitanjima odlučujemo vrijednostima.');
+      }
+    });
+  });
+});
+
+/* ---------- uloge ---------- */
+const uloge = [
+  {ik:"🚜", ime:"Dragica, vlasnica OPG-a iz Slavonije", pod:"Uzgaja kukuruz i soju na 80 hektara",
+   vazno:"Preživjeti na tržištu. Štetnici i suše svake godine odnose dio uroda, a cijene goriva i zaštitnih sredstava rastu.",
+   arg:"Kolege u Argentini i SAD-u imaju otporne sorte i manje troškove. Zašto ja ne smijem birati što ću sijati?",
+   slab:"Hrvatski proizvođači mogu na izvozu dobiti višu cijenu baš zato što je Hrvatska „bez GMO-a”."},
+  {ik:"🌱", ime:"Ivan, ekološki proizvođač s Krka", pod:"Ima certifikat za ekološki uzgoj",
+   vazno:"Čistoća njegovih usjeva i povjerenje kupaca.",
+   arg:"Pelud putuje vjetrom i kukcima. Ako susjed posije GM kukuruz, moj usjev se može onečistiti i izgubit ću certifikat, a za to nisam ništa kriv.",
+   slab:"Postoje pravila o sigurnosnim udaljenostima između polja, a i sam ekološki uzgoj ima manje prinose i skuplju hranu."},
+  {ik:"🔬", ime:"Dr. Maja, molekularna biologinja", pod:"Radi na institutu za biljnu genetiku",
+   vazno:"Da se odluke donose na temelju dokaza, a ne straha.",
+   arg:"Velike znanstvene ustanove slažu se da je odobrena GM hrana jednako sigurna kao obična. Genomskim uređivanjem možemo za nekoliko godina dobiti sorte otporne na sušu, koje će nam trebati zbog klimatskih promjena.",
+   slab:"Sigurnost za zdravlje ne odgovara na pitanja o moći korporacija, ovisnosti poljoprivrednika i bioraznolikosti."},
+  {ik:"🏢", ime:"Predstavnik sjemenarske tvrtke", pod:"Međunarodna korporacija",
+   vazno:"Povrat ulaganja u istraživanje.",
+   arg:"Razvoj nove GM sorte traje više od deset godina i košta stotine milijuna eura. Bez patenta nitko ne bi ulagao, a bez ulaganja nema novih sorti.",
+   slab:"Nekoliko korporacija kontrolira velik dio svjetskog tržišta sjemena, a poljoprivrednici ne smiju čuvati vlastito sjeme."},
+  {ik:"🩺", ime:"Dr. Amihan, liječnica s Filipina", pod:"Radi u siromašnim ruralnim područjima",
+   vazno:"Djeca koja zbog nedostatka vitamina A slijepe i umiru.",
+   arg:"Zlatna riža razvijena je kao javno dobro, bez naknade za siromašne poljoprivrednike. Dok bogate zemlje raspravljaju, moja djeca gube vid. I zabrana ima žrtve.",
+   slab:"Nedostatak vitamina A može se rješavati i dodacima prehrani te raznolikijom prehranom. Neki kažu da je zlatna riža odvlačenje pažnje od siromaštva."},
+  {ik:"🐝", ime:"Marko, pčelar iz Zagorja", pod:"Ima 120 košnica",
+   vazno:"Pčele, bioraznolikost i zdrav okoliš.",
+   arg:"Velike monokulture otporne na herbicide znače polja bez ijednog cvijeta. Pčele nemaju što jesti. Ne bojim se gena, bojim se načina poljoprivrede koji dolazi s njima.",
+   slab:"Monokulture i herbicidi postoje i bez GMO-a, a neki GM usjevi smanjuju upotrebu insekticida."},
+  {ik:"🛒", ime:"Ana, mama dvoje djece", pod:"Kupuje za obitelj s ograničenim budžetom",
+   vazno:"Da zna što jede i da hrana bude dostupna.",
+   arg:"Možda je sigurno, ali hoću znati što kupujem i sama odlučiti. Zato tražim jasno označavanje. A ako zabrana poskupi meso, tko će to platiti?",
+   slab:"Ne može sama procijeniti znanstvene dokaze, pa mora nekome vjerovati. Kome?"},
+  {ik:"🏛️", ime:"Predsjednik skupštine (Ministarstvo)", pod:"Vodi raspravu i ne zastupa nijednu stranu",
+   vazno:"Pošten postupak i odluka koju će građani prihvatiti.",
+   arg:"Pazi da svatko dođe do riječi, da se poštuje vrijeme od 60 sekundi i da se napadaju argumenti, a ne ljudi. Na kraju sažmi tri najjača argumenta za i protiv.",
+   slab:"Teško je biti neutralan. Bi li pristrano vođenje rasprave moglo utjecati na ishod?"}
+];
+const ulogeHost = document.getElementById('uloge');
+function karta(u){
+  return '<div class="uloga"><div class="tko"><span aria-hidden="true">' + u.ik + '</span><div><h3>' + u.ime +
+    '</h3><div class="podnaslov">' + u.pod + '</div></div></div><dl><div><dt>Što ti je najvažnije</dt><dd>' + u.vazno +
+    '</dd></div><div><dt>Tvoj najjači argument</dt><dd>' + u.arg + '</dd></div><div><dt>Tvoja slaba točka (pripremi odgovor!)</dt><dd>' +
+    u.slab + '</dd></div></dl></div>';
+}
+let preostale = [];
+document.getElementById('btnUloga').addEventListener('click', () => {
+  if (!preostale.length) preostale = uloge.map((_, i) => i);
+  const i = preostale.splice(Math.floor(Math.random() * preostale.length), 1)[0];
+  ulogeHost.innerHTML = karta(uloge[i]) + '<p class="video-izvor" style="margin:0;color:var(--siva);font-size:.88rem">Preostalo neizvučenih uloga: ' + preostale.length + (preostale.length ? '' : ' (sljedeći klik kreće ispočetka)') + '</p>';
+});
+document.getElementById('btnSve').addEventListener('click', () => { ulogeHost.innerHTML = uloge.map(karta).join(''); });
+
+/* ---------- štoperica ---------- */
+let ukupno = 480, ostalo = 480, tik = null;
+const satEl = document.getElementById('sat'), satBtn = document.getElementById('satStart');
+function prikazi(){ const m = Math.floor(ostalo / 60), s = ostalo % 60; satEl.textContent = m + ':' + String(s).padStart(2, '0'); satEl.classList.toggle('kraj', ostalo === 0); }
+function stani(){ clearInterval(tik); tik = null; satBtn.textContent = '▶ Pokreni'; }
+satBtn.addEventListener('click', () => {
+  if (tik) { stani(); return; }
+  if (ostalo === 0) ostalo = ukupno;
+  satBtn.textContent = '⏸ Pauza';
+  tik = setInterval(() => { ostalo--; prikazi(); if (ostalo <= 0) { ostalo = 0; prikazi(); stani(); } }, 1000);
+});
+document.querySelectorAll('[data-min]').forEach(b => b.addEventListener('click', () => { stani(); ukupno = ostalo = Number(b.dataset.min) * 60; prikazi(); }));
+
+/* ---------- glasanje ---------- */
+const prijedlozi = [
+  ["A", "Potpuna zabrana", "Zabraniti i uzgoj i uvoz GM hrane i stočne hrane. Hrvatska je potpuno „bez GMO-a”."],
+  ["B", "Sadašnje stanje", "Zabrana uzgoja ostaje, a uvoz odobrene GM hrane i stočne hrane dopušten je uz obavezno označavanje."],
+  ["C", "Samo genomsko uređivanje", "Dopustiti uzgoj biljaka dobivenih preciznim genomskim uređivanjem (bez tuđih gena), uz označavanje. Transgeni GMO ostaju zabranjeni."],
+  ["D", "Dopustiti uz nadzor", "Dopustiti uzgoj svih GM usjeva koje odobri EU, uz sigurnosne udaljenosti, stroge provjere i označavanje."]
+];
+const glasovi = [0, 0, 0, 0];
+const glasHost = document.getElementById('glasanje');
+prijedlozi.forEach((p, i) => {
+  const el = document.createElement('div');
+  el.className = 'prijedlog';
+  el.innerHTML = '<span class="slovo">' + p[0] + '</span><div><strong>' + p[1] + '</strong><div style="font-size:.9rem;color:var(--siva)">' +
+    p[2] + '</div><div class="traka"><span></span></div></div><div class="brojac"><button type="button" aria-label="Oduzmi glas">−</button><b>0</b><button type="button" aria-label="Dodaj glas">+</button></div>';
+  const [minus, plus] = el.querySelectorAll('button');
+  minus.addEventListener('click', () => { if (glasovi[i] > 0) glasovi[i]--; osvjezi(); });
+  plus.addEventListener('click', () => { glasovi[i]++; osvjezi(); });
+  glasHost.appendChild(el);
+});
+function osvjezi(){
+  const zbroj = glasovi.reduce((a, b) => a + b, 0);
+  glasHost.querySelectorAll('.prijedlog').forEach((el, i) => {
+    el.querySelector('b').textContent = glasovi[i];
+    el.querySelector('.traka span').style.width = (zbroj ? Math.round(100 * glasovi[i] / zbroj) : 0) + '%';
+  });
+  if (!zbroj) { document.getElementById('rez-glas').textContent = ''; return; }
+  const max = Math.max(...glasovi);
+  const pobj = prijedlozi.filter((_, i) => glasovi[i] === max).map(p => p[0] + ' (' + p[1] + ')');
+  document.getElementById('rez-glas').textContent = 'Ukupno glasova: ' + zbroj + '. ' +
+    (pobj.length > 1 ? 'Neriješeno: ' + pobj.join(' i ') + '.' : 'Vodi prijedlog ' + pobj[0] + ' s ' + Math.round(100 * max / zbroj) + ' % glasova.');
+}
+
+/* ---------- dilema ---------- */
+(function(){
+  const blok = document.getElementById('izbor-dvostruko'), izlaz = document.getElementById('odg-dvostruko');
+  const t = {
+    a:"<strong>Argument iz dosljednosti.</strong> Ako je GM soja dovoljno sigurna da je jedu svinje čije meso jedemo, teško je objasniti zašto je kukuruz preopasan za polja. Ali pazi: možda zabrana uzgoja nije zbog zdravlja, nego zbog okoliša i ekološkog „brenda” hrvatske poljoprivrede. Tada nije nužno licemjerje.",
+    b:"<strong>Razlikovanje rizika.</strong> Dobro uočeno: rizik za zdravlje (jedenje) i rizik za okoliš (pelud, korovi, bioraznolikost) nisu isti. Zemlja može smatrati GM hranu sigurnom za jelo, a ipak ne željeti GM polja. Ipak, uvozom samo prebacujemo okolišne posljedice na drugu zemlju, primjerice Brazil ili Argentinu. Je li to pravedno?",
+    c:"<strong>Politički realizam.</strong> Mnoge odluke su kompromisi između cijene, okoliša i javnog mnijenja. To nije nužno loše, ali etika traži da kompromis znamo i <em>obrazložiti</em>, a ne samo prihvatiti. Kako bi ga ti objasnio/objasnila poljoprivrednici Dragici?"
+  };
+  blok.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    blok.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+    b.classList.add('aktivan'); izlaz.innerHTML = t[b.dataset.k]; izlaz.classList.add('vidljiv');
+  }));
+})();
+
+/* ---------- kviz ---------- */
+const pitanja = [
+  {p:"Što je transgeni GMO?",
+   o:["Biljka dobivena križanjem dviju sorti iste vrste.", "Organizam u koji je unesen gen druge vrste.", "Biljka uzgojena bez pesticida.", "Bilo koja biljka iz staklenika."],
+   t:1, obj:"Klasično oplemenjivanje i mutageneza ne smatraju se GMO-om, a genomsko uređivanje često ne unosi tuđi gen."},
+  {p:"Argument „GM hrana nije prirodna, dakle je loša” primjer je…",
+   o:["utilitarističkog argumenta", "načela opreza", "naturalističke pogreške", "znanstvenog konsenzusa"],
+   t:2, obj:"Iz toga što je nešto prirodno ne slijedi da je dobro, niti iz neprirodnosti slijedi da je loše."},
+  {p:"Što prema načelu opreza vrijedi kad su moguće posljedice ozbiljne i nepovratne?",
+   o:["Novost treba odmah uvesti pa pratiti posljedice.", "Teret dokaza je na onome tko uvodi novost.", "Odluku treba prepustiti tržištu.", "Rizike treba zanemariti ako je korist velika."],
+   t:1, obj:"Prigovor načelu opreza: i odustajanje od novosti ima posljedice, kao u slučaju zlatne riže."},
+  {p:"Zašto je razvijena zlatna riža?",
+   o:["Da bude otporna na sušu.", "Da sadrži beta-karoten i tako pomogne protiv nedostatka vitamina A.", "Da brže raste.", "Da bude jeftinija za izvoz."],
+   t:1, obj:"Prema WHO-u, nedostatak vitamina A godišnje uzrokuje sljepoću kod 250 000 do 500 000 djece."},
+  {p:"Koje je etičko pitanje otvorio slučaj Bowman protiv Monsanta (2013.)?",
+   o:["Je li GM hrana kancerogena.", "Smije li tvrtka imati patent na sjeme koje poljoprivrednik ne smije ponovno sijati.", "Smiju li se GM usjevi izvoziti u EU.", "Smiju li pčele oprašivati GM usjeve."],
+   t:1, obj:"To je pitanje pravednosti i moći: tko kontrolira temelj ljudske prehrane."},
+  {p:"Zašto u EU postoji obavezno označavanje GM hrane, iako je odobrena GM hrana procijenjena kao sigurna?",
+   o:["Zato što je dokazano štetna.", "Zbog prava potrošača da znaju što jedu i sami odluče (autonomija).", "Zbog viših poreza.", "Označavanje u EU ne postoji."],
+   t:1, obj:"Označavanje ne govori da je proizvod opasan, nego poštuje pravo na informirani izbor."}
+];
+const kviz = document.getElementById('kviz-blok');
+let tocno = 0, rijeseno = 0;
+pitanja.forEach((q, i) => {
+  const blok = document.createElement('div');
+  blok.className = 'pitanje-blok';
+  let html = '<p class="tekst">' + (i+1) + '. ' + q.p + '</p><div class="opcije">';
+  q.o.forEach((opt, j) => { html += '<button data-j="' + j + '">' + opt + '</button>'; });
+  html += '</div><div class="objasnjenje">' + q.obj + '</div>';
+  blok.innerHTML = html;
+  kviz.appendChild(blok);
+  blok.querySelectorAll('.opcije button').forEach(b => {
+    b.addEventListener('click', () => {
+      if (blok.dataset.gotovo) return;
+      blok.dataset.gotovo = "1";
+      const j = Number(b.dataset.j);
+      if (j === q.t) { b.classList.add('tocno'); tocno++; }
+      else { b.classList.add('netocno'); blok.querySelectorAll('.opcije button')[q.t].classList.add('tocno'); }
+      blok.querySelector('.objasnjenje').classList.add('vidljiv');
+      rijeseno++;
+      if (rijeseno === pitanja.length) {
+        document.getElementById('rez-kviz').textContent = 'Rezultat: ' + tocno + ' / ' + pitanja.length +
+          (tocno === pitanja.length ? ' — skupština vam može povjeriti i sljedeću odluku.' : ' — prođi još jednom odjeljke 1 i 5.');
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>

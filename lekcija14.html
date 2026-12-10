@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 14 — Četiri utemeljitelja bioetike | Etika 4. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .tvrdnja .gumbi{flex-wrap:wrap}
+  .izvor{background:var(--bijela);border:1px solid var(--pijesak-tamni);border-left:6px solid var(--duboka);
+    border-radius:var(--radius);padding:20px 24px;margin:22px 0;box-shadow:var(--sjena)}
+  .izvor .nadnaslov{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--siva);display:block;margin-bottom:8px}
+  .izvor .original{font-family:var(--serif);font-style:italic;color:var(--siva);font-size:.95rem;margin:0 0 8px}
+  .izvor .prijevod{font-family:var(--serif);font-size:1.15rem;color:var(--duboka);margin:0 0 10px}
+  .izvor .bib{font-size:.85rem;color:var(--siva);margin:0}
+  .mislilac{display:grid;grid-template-columns:88px 1fr;gap:20px;align-items:start;margin-top:10px}
+  .mislilac .god{font-family:var(--serif);font-weight:700;color:var(--tirkiz);font-size:1.05rem;line-height:1.3}
+  @media(max-width:560px){.mislilac{grid-template-columns:1fr}}
+  .lece{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+  .lece button{font:inherit;cursor:pointer;background:var(--bijela);border:2px solid var(--pijesak-tamni);
+    border-radius:999px;padding:8px 18px;font-weight:600;color:var(--duboka)}
+  .lece button:hover{border-color:var(--tirkiz)}
+  .lece button.aktivan{background:var(--duboka);border-color:var(--duboka);color:#fff}
+  .leca-izlaz{background:var(--bijela);border:1px solid var(--pijesak-tamni);border-radius:var(--radius);
+    padding:20px 24px;box-shadow:var(--sjena);min-height:110px}
+  ol.literatura{padding-left:1.2rem;display:grid;gap:8px;font-size:.93rem}
+  ol.literatura em{font-style:italic}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 4. razred</a>
+    <nav>
+      <a href="#jahr">Jahr</a>
+      <a href="#potter">Potter</a>
+      <a href="#jonas">Jonas</a>
+      <a href="#covic">Čović</a>
+      <a href="#slucaj">Slučaj</a>
+      <a href="#kviz">Kviz</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 14</span>
+    <h1>Četiri utemeljitelja bioetike</h1>
+    <p class="lead">Bioetika nije samo popis pravila za bolnice. Iza nje stoje četiri velike ideje: da poštovanje
+    pripada <strong>svemu živome</strong> (Jahr), da znanost i vrijednosti moraju biti povezane <strong>mostom</strong> (Potter),
+    da moć tehnike traži <strong>novu odgovornost</strong> (Jonas) i da o životu ne smije odlučivati <strong>samo jedna
+    perspektiva</strong> (Čović). U ovoj lekciji čitamo ih iz izvornih tekstova.</p>
+    <svg class="puls" viewBox="0 0 340 28" fill="none" aria-hidden="true">
+      <path d="M0 14h110l10-11 12 22 11-22 9 11h68l8-7 9 14 8-7h95" stroke="#1f8a80" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ishodi učenja</span>
+    <p style="margin-bottom:0">Nakon lekcije trebaš moći: objasniti <strong>Jahrov bioetički imperativ</strong> i njegov odnos
+    prema Kantu; objasniti zašto Potter bioetiku zamišlja kao <strong>most</strong> između prirodnih znanosti i humanistike te
+    što je <strong>globalna bioetika</strong>; izložiti <strong>Jonasov imperativ odgovornosti</strong>, heuristiku straha i
+    prednost loše prognoze; objasniti <strong>integrativnu bioetiku</strong> i <strong>pluriperspektivizam</strong> Ante Čovića;
+    razlikovati <strong>široko</strong> (europsko, integrativno) od <strong>uskog</strong> (biomedicinskog) shvaćanja bioetike;
+    te primijeniti sva četiri pristupa na stvaran slučaj.</p>
+  </div>
+
+  <ol class="sadrzaj">
+    <li><a href="#dvije">Dvije bioetike: široka i uska</a></li>
+    <li><a href="#jahr">Fritz Jahr: poštuj svako živo biće</a></li>
+    <li><a href="#potter">Van Rensselaer Potter: most prema budućnosti</a></li>
+    <li><a href="#jonas">Hans Jonas: etika za tehnološku civilizaciju</a></li>
+    <li><a href="#covic">Ante Čović: integrativna bioetika</a></li>
+    <li><a href="#usporedba">Usporedba i vježba „Tko je to rekao?”</a></li>
+    <li><a href="#slucaj">Slučaj: komarci koji bi mogli iskorijeniti malariju</a></li>
+    <li><a href="#kviz">Provjera znanja i literatura</a></li>
+  </ol>
+
+  <h2 id="dvije">1. Dvije bioetike: široka i uska</h2>
+  <p>U <a href="lekcija1.html">1. lekciji</a> upoznali smo bioetiku uglavnom kroz medicinu: informirani pristanak, četiri
+  načela, transplantacije. To je jedno, i to najpoznatije, lice bioetike. Ali sama riječ <em>bio-etika</em>
+  (grč. <em>bios</em>, život, i <em>ethos</em>, običaj, značaj) obećava više: etiku <strong>života</strong>, a ne samo
+  etiku <strong>medicine</strong>.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🏥</span>
+      <h3>Uska (biomedicinska) bioetika</h3>
+      <p>Razvija se od 1971. na Kennedyjevu institutu za etiku Sveučilišta Georgetown u Washingtonu (André Hellegers), a
+      kanonski oblik dobiva u knjizi <strong>Toma Beauchampa i Jamesa Childressa</strong> <em>Principles of Biomedical Ethics</em>
+      (1979.): autonomija, neškodljivost, dobročinstvo, pravednost. Središte: <strong>liječnik i pacijent</strong>.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🌍</span>
+      <h3>Široka (integrativna) bioetika</h3>
+      <p>Polazi od <strong>Jahra</strong> (1927.) i <strong>Pottera</strong> (1970.), filozofski je produbljuje <strong>Jonas</strong> (1979.),
+      a u Hrvatskoj je razvija <strong>Čović</strong> (od 2000-ih). Središte: <strong>život u cjelini</strong>: ljudi, životinje,
+      biljke, okoliš i buduće generacije.</p>
+    </div>
+  </div>
+
+  <ul class="crta">
+    <li><span class="god">1927.</span> Fritz Jahr u časopisu <em>Kosmos</em> objavljuje članak „Bio-Ethik” i formulira bioetički imperativ.</li>
+    <li><span class="god">1970.</span> Van Rensselaer Potter objavljuje članak „Bioethics, the Science of Survival”, a 1971. knjigu <em>Bioethics: Bridge to the Future</em>.</li>
+    <li><span class="god">1971.</span> Na Georgetownu se osniva Kennedyjev institut; riječ „bioetika” počinje se koristiti uglavnom za medicinsku etiku.</li>
+    <li><span class="god">1979.</span> Hans Jonas objavljuje <em>Das Prinzip Verantwortung</em>; iste godine Beauchamp i Childress objavljuju četiri načela.</li>
+    <li><span class="god">1988.</span> Potter objavljuje <em>Global Bioethics</em> i vraća bioetiku njezinu širem značenju.</li>
+    <li><span class="god">1997.</span> Jahr je ponovno otkriven (Rolf Löther), a od 2007. o njemu se piše širom svijeta (Hans-Martin Sass).</li>
+    <li><span class="god">2002.</span> Počinju <strong>Lošinjski dani bioetike</strong>, središnji skup integrativne bioetike u Hrvatskoj.</li>
+    <li><span class="god">2004.</span> Ante Čović objavljuje knjigu <em>Etika i bioetika: razmišljanja na pragu bioetičke epohe</em>.</li>
+  </ul>
+
+  <hr class="razdjelnik">
+
+  <!-- JAHR -->
+  <h2 id="jahr">2. Fritz Jahr: poštuj svako živo biće</h2>
+
+  <div class="mislilac">
+    <div class="god">1895.&ndash;<br>1953.</div>
+    <div>
+      <p><strong>Fritz Jahr</strong> bio je protestantski pastor i učitelj u Halleu u Njemačkoj. Nije bio slavan sveučilišni
+      profesor, nego pisac kratkih članaka. Ipak, prvi je upotrijebio riječ <strong>„bioetika”</strong> (<em>Bio-Ethik</em>),
+      četrdeset tri godine prije Pottera.</p>
+      <p>Njegovo polazište je jednostavno: znanost njegova doba (fiziologija i psihologija) počela je ljude, životinje i
+      biljke proučavati istim metodama, kao srodna bića. Ako znanost više ne vidi oštru granicu između čovjeka i ostatka
+      živoga, zaključuje Jahr, onda je ne može vidjeti ni etika. Uz to se poziva na sv. Franju Asiškoga, koji je
+      životinje zvao braćom, i na Schopenhauerovu etiku suosjećanja.</p>
+    </div>
+  </div>
+
+  <div class="izvor">
+    <span class="nadnaslov">Izvorni tekst · bioetički imperativ</span>
+    <p class="original">„Achte jedes Lebewesen grundsätzlich als einen Selbstzweck und behandle es nach Möglichkeit als solchen!”</p>
+    <p class="prijevod">„Poštuj svako živo biće načelno kao svrhu po sebi i postupaj s njim, ako je moguće, kao takvim!”</p>
+    <p class="bib">F. Jahr, „Bio-Ethik. Eine Umschau über die ethischen Beziehungen des Menschen zu Tier und Pflanze”, <em>Kosmos</em>, 1927.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🔁</span>
+      <h3>Kant, prepravljen</h3>
+      <p>Kantov praktični imperativ glasi: prema <em>čovječnosti</em> postupaj uvijek i kao prema svrsi, a nikad samo kao prema
+      sredstvu. Jahr zamjenjuje „čovječnost” s „<strong>svako živo biće</strong>”. Krug moralnog obzira širi se s razumnih bića
+      na sve što živi.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">⚖️</span>
+      <h3>Dvije male riječi</h3>
+      <p><em>Grundsätzlich</em> (načelno) i <em>nach Möglichkeit</em> (ako je moguće). Jahr nije naivan: moramo jesti, liječiti se od
+      bakterija, kositi travu. Ne zabranjuje korištenje drugih bića, nego traži da ga uvijek možemo <strong>opravdati</strong>.
+      Teret dokaza je na onome tko nanosi štetu.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">✝️</span>
+      <h3>Peta zapovijed</h3>
+      <p>Jahr je bio i pastor. U kasnijim tekstovima tumači zapovijed „Ne ubij” tako da se ne odnosi samo na ljude, nego, u
+      mjeri u kojoj je moguće, na sav život. Njegova bioetika spaja Kanta, kršćanstvo i tadašnju biologiju.</p>
+    </div>
+  </div>
+
+  <div class="kutija povijest">
+    <span class="nadnaslov">Hrvatska veza</span>
+    <p style="margin-bottom:0">Jahr je desetljećima bio zaboravljen. U njegovu ponovnom otkrivanju važnu ulogu ima
+    <strong>Rijeka</strong>: Amir Muzur i Iva Rinčić s riječkog Medicinskog fakulteta istraživali su njegov rad, ondje
+    izlazi časopis <em>JAHR – Europski časopis za bioetiku</em>, a 2013. osnovan je i Centar za istraživanje i
+    dokumentaciju europske bioetike „Fritz Jahr”. Za hrvatsku integrativnu bioetiku Jahr je dokaz da bioetika od samog
+    početka nije bila samo medicinska, nego <strong>europska i široka</strong>.</p>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Pitanje za tekst</span>
+    <p style="margin-bottom:0">Ako je i komarac „svrha po sebi”, smijemo li ga ubiti? Kako bi Jahr upotrijebio riječi
+    „ako je moguće” da odgovori na to pitanje? Zapamti svoj odgovor, trebat će ti u odjeljku 7.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- POTTER -->
+  <h2 id="potter">3. Van Rensselaer Potter: most prema budućnosti</h2>
+
+  <div class="mislilac">
+    <div class="god">1911.&ndash;<br>2001.</div>
+    <div>
+      <p><strong>Van Rensselaer Potter</strong> bio je američki biokemičar i istraživač raka na Sveučilištu Wisconsin u
+      Madisonu. Nije bio filozof, nego znanstvenik koji se zabrinuo: znanost raste brže od naše sposobnosti da odlučimo
+      <em>kako</em> se njome služiti. Ne znajući za Jahra, ponovno je skovao riječ „bioetika”.</p>
+      <p>Na njega je utjecao britanski pisac <strong>C. P. Snow</strong>, koji je 1959. upozorio da su se
+      <strong>„dvije kulture”</strong>, prirodne znanosti i humanistika, razišle toliko da više ne razumiju jedna drugu.
+      Potter je htio sagraditi most između njih.</p>
+    </div>
+  </div>
+
+  <div class="izvor">
+    <span class="nadnaslov">Izvorni tekst · zašto riječ „bioetika”</span>
+    <p class="original">„I propose the term Bioethics in order to emphasize the two most important ingredients in achieving
+    the new wisdom that is so desperately needed: biological knowledge and human values.”</p>
+    <p class="prijevod">„Predlažem naziv bioetika kako bih naglasio dva najvažnija sastojka za postizanje nove mudrosti koja nam je
+    tako očajnički potrebna: biološko znanje i ljudske vrijednosti.”</p>
+    <p class="bib">V. R. Potter, <em>Bioethics: Bridge to the Future</em>, Prentice-Hall, 1971., predgovor.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🌉</span>
+      <h3>Most</h3>
+      <p>Bioetika je za Pottera most između <strong>činjenica</strong> (biologija) i <strong>vrijednosti</strong> (etika), ali i
+      most između sadašnjosti i <strong>budućnosti</strong>. Mudrost definira kao znanje o tome kako upotrijebiti znanje za
+      društveno dobro.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🧬</span>
+      <h3>Znanost o preživljavanju</h3>
+      <p>Već naslov njegova članka iz 1970. kaže sve: <em>Bioethics, the Science of Survival</em>. Pitanje nije samo kako
+      liječiti pojedinca, nego kako će <strong>čovječanstvo preživjeti</strong> uz rast stanovništva, onečišćenje i moć
+      tehnologije.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🍂</span>
+      <h3>Globalna bioetika</h3>
+      <p>Razočaran što se „njegova” riječ suzila na medicinsku etiku, Potter 1988. piše <em>Global Bioethics</em>, s podnaslovom
+      <em>Building on the Leopold Legacy</em>. Spaja medicinsku etiku s ekološkom etikom <strong>Alda Leopolda</strong>.</p>
+    </div>
+  </div>
+
+  <div class="izvor">
+    <span class="nadnaslov">Potterov uzor · etika zemlje</span>
+    <p class="original">„A thing is right when it tends to preserve the integrity, stability, and beauty of the biotic
+    community. It is wrong when it tends otherwise.”</p>
+    <p class="prijevod">„Nešto je ispravno kad teži očuvanju cjelovitosti, stabilnosti i ljepote biotičke zajednice. Pogrešno je kad
+    teži suprotnome.”</p>
+    <p class="bib">A. Leopold, <em>A Sand County Almanac</em>, 1949. (Sjeti se ekocentrizma iz <a href="lekcija4.html">4. lekcije</a>.)</p>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Pitanje za tekst</span>
+    <p style="margin-bottom:0">Potter je bio znanstvenik koji je tražio da znanost sluša humanistiku. Navedi jedan današnji primjer
+    u kojem je „biološko znanje” napredovalo brže od „ljudskih vrijednosti”. Što bi Potter predložio?</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- JONAS -->
+  <h2 id="jonas">4. Hans Jonas: etika za tehnološku civilizaciju</h2>
+
+  <div class="mislilac">
+    <div class="god">1903.&ndash;<br>1993.</div>
+    <div>
+      <p><strong>Hans Jonas</strong> bio je njemačko-židovski filozof, Heideggerov student. Godine 1933. emigrirao je iz
+      nacističke Njemačke, u Drugom svjetskom ratu borio se u Židovskoj brigadi britanske vojske, a majka mu je ubijena u
+      Auschwitzu. Poslije rata predavao je u Kanadi i u New Yorku. Iskusio je na vlastitoj koži kamo vodi moć bez
+      odgovornosti.</p>
+      <p>Njegovo glavno djelo <em>Načelo odgovornost</em> (1979.) nosi podnaslov <em>Pokušaj etike za tehnološku civilizaciju</em>.
+      U <a href="lekcija2.html">2. lekciji</a> upoznali smo njegov imperativ. Ovdje čitamo zašto ga je uopće trebao.</p>
+    </div>
+  </div>
+
+  <div class="izvor">
+    <span class="nadnaslov">Izvorni tekst · prva rečenica predgovora</span>
+    <p class="original">„Der endgültig entfesselte Prometheus, dem die Wissenschaft nie gekannte Kräfte und die Wirtschaft den
+    rastlosen Antrieb gibt, ruft nach einer Ethik …”</p>
+    <p class="prijevod">„Konačno oslobođeni Prometej, kojemu znanost daje nikad viđene snage, a gospodarstvo neumoran poticaj,
+    vapi za etikom …”</p>
+    <p class="bib">H. Jonas, <em>Das Prinzip Verantwortung. Versuch einer Ethik für die technologische Zivilisation</em>, Insel, 1979., predgovor.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">📏</span>
+      <h3>Zašto stara etika nije dovoljna</h3>
+      <p>Sva dotadašnja etika, kaže Jonas, bila je etika <strong>bližnjega i sadašnjosti</strong>: tiče se ljudi koji su tu, sada.
+      Pretpostavljala je da ljudsko djelovanje ne može trajno promijeniti prirodu. Moderna tehnika to može. Posljedice
+      naših djela sežu tisućama kilometara i stotinama godina daleko.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">😨</span>
+      <h3>Heuristika straha</h3>
+      <p>Lakše prepoznajemo što ne želimo nego što želimo. Zato strah, ako je razuman, služi kao <strong>putokaz</strong>:
+      zamišljanjem najgoreg ishoda otkrivamo što moramo sačuvati.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">⚠️</span>
+      <h3>Prednost loše prognoze</h3>
+      <p>Kad je u pitanju opstanak čovječanstva, lošijoj prognozi treba dati prednost pred boljom. Ne zato što je
+      vjerojatnija, nego zato što je pogreška <strong>nepopravljiva</strong>. Iz toga se razvilo današnje načelo opreza.</p>
+    </div>
+  </div>
+
+  <div class="izvor">
+    <span class="nadnaslov">Izvorni tekst · imperativ odgovornosti</span>
+    <p class="original">„Handle so, daß die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen
+    Lebens auf Erden.”</p>
+    <p class="prijevod">„Djeluj tako da učinci tvojega djelovanja budu spojivi s trajnošću istinski ljudskog života na Zemlji.”</p>
+    <p class="bib">Negativna inačica: „Djeluj tako da učinci tvojega djelovanja ne razaraju buduću mogućnost takvoga života.”</p>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ključni pojam</span>
+    <h3>Novorođenče: pralik svake odgovornosti</h3>
+    <p style="margin-bottom:0">Kako netko može biti odgovoran prema onima koji još ne postoje i koji mu ništa ne mogu uzvratiti?
+    Jonas odgovara primjerom koji svatko razumije: <strong>novorođenče</strong>. Samo njegovo disanje, kaže, neoborivo nam
+    nalaže da se o njemu brinemo. Odgovornost roditelja nije ugovor ni razmjena, nego odgovor na krhkost. Takav mora biti i
+    naš odnos prema budućim generacijama i prema prirodi: <strong>odgovornost za ono što je krhko i o nama ovisi</strong>.</p>
+  </div>
+
+  <details class="akordeon">
+    <summary>Kritika Jonasa</summary>
+    <p>Kritičari prigovaraju da <strong>heuristika straha</strong> može voditi u paralizu: gotovo svaka novost (cjepiva, električna
+    energija, internet) imala je i zastrašujuće scenarije. Kad bismo uvijek birali lošu prognozu, nikad ne bismo ništa uveli.</p>
+    <p style="margin-bottom:0">Drugi je prigovor politički: Jonas je razmišljao bi li za dugoročne odluke bolja bila vlast stručne
+    elite nego demokracija, jer birači misle na sljedeće izbore, a ne na sljedeće stoljeće. Mnogi su ga zbog toga oštro
+    kritizirali. Pitanje je ipak ostalo otvoreno: kako demokracija može zastupati one koji još nemaju glas?</p>
+  </details>
+
+  <hr class="razdjelnik">
+
+  <!-- ČOVIĆ -->
+  <h2 id="covic">5. Ante Čović: integrativna bioetika</h2>
+
+  <div class="mislilac">
+    <div class="god">Zagreb</div>
+    <div>
+      <p><strong>Ante Čović</strong> je hrvatski filozof, profesor na Odsjeku za filozofiju Filozofskog fakulteta u Zagrebu i
+      glavni utemeljitelj <strong>integrativne bioetike</strong>. Pokrenuo je <strong>Lošinjske dane bioetike</strong> (od 2002.),
+      na kojima se svake godine sastaju filozofi, liječnici, biolozi, pravnici, teolozi i ekolozi iz cijele Europe. S njemačkim
+      filozofom Thomasom Sörenom Hoffmannom uredio je zbornik <em>Integrative Bioethik</em> (2007.), kojim je hrvatska
+      škola predstavljena europskoj javnosti.</p>
+      <p>Njegova je ključna knjiga <em>Etika i bioetika: razmišljanja na pragu bioetičke epohe</em> (Zagreb, 2004.). Već
+      naslov govori da bioetika za njega nije samo nova disciplina, nego znak <strong>nove epohe</strong>: vremena u kojem je
+      <strong>život sam postao ugrožen</strong> i u kojem pitanje o životu postaje središnje pitanje mišljenja.</p>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🔭</span>
+      <h3>Pluriperspektivizam</h3>
+      <p>O životu ne može govoriti samo jedna struka. Čović traži da se u bioetičkoj raspravi sretnu <strong>znanstvene</strong>
+      perspektive (medicina, biologija, pravo, sociologija) i <strong>neznanstvene</strong> (filozofska, religijska, kulturna,
+      svjetonazorska, umjetnička). Nijedna nema pravo na posljednju riječ, ali svaka nešto vidi.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🧩</span>
+      <h3>Integrativnost</h3>
+      <p>Perspektive se ne smiju samo nabrojiti jedna do druge, nego <strong>povezati</strong> (lat. <em>integrare</em>,
+      sjediniti) u cjelovito razumijevanje problema. Etika pritom ima ulogu posrednika: pomaže da različite perspektive
+      dođu do zajedničkog suda.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🧭</span>
+      <h3>Orijentacijska znanost</h3>
+      <p>Bioetika ne proizvodi nova znanja o stanicama ili genima, nego daje <strong>orijentaciju</strong>: pomaže društvu odlučiti
+      kamo s tim znanjima. Zato se ne svodi na pravila za liječnike, nego obuhvaća i okoliš, životinje, tehniku i politiku.</p>
+    </div>
+  </div>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead><tr><th>&nbsp;</th><th>Biomedicinska etika (Georgetown)</th><th>Integrativna bioetika (Čović)</th></tr></thead>
+      <tbody>
+        <tr><th>Područje</th><td>Medicina i biomedicinska istraživanja</td><td>Život u cjelini: čovjek, životinje, biljke, okoliš, budućnost</td></tr>
+        <tr><th>Metoda</th><td>Primjena četiri načela na slučaj</td><td>Susret i povezivanje mnogih perspektiva</td></tr>
+        <tr><th>Tko sudjeluje</th><td>Liječnici, pravnici, etičari</td><td>I znanstvenici i neznanstvene perspektive: religija, kultura, umjetnost</td></tr>
+        <tr><th>Uzori</th><td>Beauchamp i Childress</td><td>Jahr, Potter, Jonas</td></tr>
+        <tr><th>Snaga</th><td>Jasna, praktična, upotrebljiva u bolnici</td><td>Cjelovita, vidi probleme koje uska bioetika ne vidi</td></tr>
+        <tr><th>Slabost</th><td>Ne vidi okoliš, životinje i buduće generacije</td><td>Teže je doći do konkretne, brze odluke</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Pitanje za tekst</span>
+    <p style="margin-bottom:0">Zašto bi u raspravi o, primjerice, eutanaziji ili GMO-u (<a href="lekcija13.html">13. lekcija</a>)
+    trebalo čuti i teologa, pjesnika ili predstavnika lokalne zajednice, a ne samo liječnika i biologa? Navedi jedan
+    argument za i jedan protiv Čovićeva pluriperspektivizma.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- USPOREDBA -->
+  <h2 id="usporedba">6. Usporedba četvorice</h2>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead><tr><th>&nbsp;</th><th>Jahr</th><th>Potter</th><th>Jonas</th><th>Čović</th></tr></thead>
+      <tbody>
+        <tr><th>Ključno djelo</th><td>„Bio-Ethik” (1927.)</td><td><em>Bioethics: Bridge to the Future</em> (1971.)</td><td><em>Das Prinzip Verantwortung</em> (1979.)</td><td><em>Etika i bioetika</em> (2004.)</td></tr>
+        <tr><th>Struka</th><td>Pastor i učitelj</td><td>Biokemičar, onkolog</td><td>Filozof</td><td>Filozof</td></tr>
+        <tr><th>Glavna ideja</th><td>Bioetički imperativ</td><td>Most između znanosti i vrijednosti</td><td>Imperativ odgovornosti</td><td>Integrativna bioetika</td></tr>
+        <tr><th>Krug obzira</th><td>Sva živa bića</td><td>Čovječanstvo i biosfera</td><td>Buduće generacije i priroda</td><td>Život u cjelini</td></tr>
+        <tr><th>Ključni pojam</th><td>Svrha po sebi</td><td>Znanost o preživljavanju</td><td>Heuristika straha</td><td>Pluriperspektivizam</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Vježba: tko je to rekao?</h3>
+  <p>Izjave su sažeci ideja, a ne doslovni citati. Odredi kome pripadaju.</p>
+  <div class="sort-igra" id="igra"></div>
+  <p class="rezultat" id="rez-igra"></p>
+
+  <hr class="razdjelnik">
+
+  <!-- SLUČAJ -->
+  <h2 id="slucaj">7. Slučaj: komarci koji bi mogli iskorijeniti malariju</h2>
+
+  <div class="slucaj">
+    <span class="broj">Stvaran slučaj</span>
+    <h3>Genski pogon (engl. <em>gene drive</em>)</h3>
+    <p>Malarija svake godine ubije oko <strong>600 000 ljudi</strong>, većinom djece mlađe od pet godina u Africi. Prenose je
+    ženke komaraca roda <em>Anopheles</em>. Znanstvenici su razvili <strong>genski pogon</strong>: genetsku promjenu koja se
+    nasljeđuje kod gotovo svih potomaka, umjesto kod polovice, pa se u nekoliko generacija proširi kroz cijelu divlju
+    populaciju. Takva promjena mogla bi ženke učiniti neplodnima i lokalno <strong>iskorijeniti</strong> vrstu koja prenosi
+    malariju. Istraživački projekt <em>Target Malaria</em> u Burkini Faso već je 2019. pustio genetski modificirane
+    komarce (još bez genskog pogona) da bi ispitao kako se ponašaju u prirodi.</p>
+    <p style="margin-bottom:0"><strong>Problem:</strong> genski pogon, jednom pušten, <strong>ne može se vratiti</strong>. Ne poštuje
+    državne granice i mijenja ekosustav na način koji nitko ne može potpuno predvidjeti.</p>
+    <div class="sukob"><span>Spašeni životi</span><span>vs.</span><span>Nepovratnost</span><span>vs.</span><span>Život druge vrste</span></div>
+  </div>
+
+  <p>Pogledaj slučaj kroz četiri „leće”. Klikni na ime.</p>
+  <div class="lece" id="lece">
+    <button data-k="jahr">Jahr</button>
+    <button data-k="potter">Potter</button>
+    <button data-k="jonas">Jonas</button>
+    <button data-k="covic">Čović</button>
+  </div>
+  <div class="leca-izlaz" id="leca-izlaz"><p style="margin:0;color:var(--siva)">Odaberi mislioca.</p></div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Tvoja odluka</span>
+    <p>Ti si u povjerenstvu koje odlučuje smije li se genski pogon pustiti u prirodu.</p>
+    <div class="izbor" id="izbor-odluka">
+      <button data-k="a">Da. Šesto tisuća mrtvih godišnje jače je od svakog rizika.</button>
+      <button data-k="b">Ne, dok se ne isključi nepovratna šteta.</button>
+      <button data-k="c">Da, ali samo uz pristanak zajednica koje to izravno pogađa i postupno.</button>
+    </div>
+    <div class="odgovor" id="odg-odluka"></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kviz">8. Provjera znanja</h2>
+  <div class="kviz" id="kviz-blok"></div>
+  <p class="rezultat" id="rez-kviz"></p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Zadaci</span>
+    <h3>Odaberi jedan</h3>
+    <p><strong>1. Imperativ za 21. stoljeće.</strong> Napiši vlastiti bioetički imperativ u jednoj rečenici, po uzoru na Kanta,
+    Jahra i Jonasa. Zatim u 8&ndash;10 rečenica objasni po čemu se razlikuje od njihovih i zašto je potreban danas.</p>
+    <p><strong>2. Lošinjski okrugli stol.</strong> U skupini od pet učenika odigrajte okrugli stol o genskom pogonu: biologinja,
+    liječnik iz Burkine Faso, ekolog, teologinja i predstavnik lokalne zajednice. Na kraju napišite zajednički zaključak koji
+    pokazuje što je svaka perspektiva dodala.</p>
+    <p style="margin-bottom:0"><strong>3. Esej.</strong> „Bioetika koja govori samo o medicini izdala je svoje ime.” Raspravi tu
+    tvrdnju (400&ndash;600 riječi) uz pozivanje na barem dva mislioca iz lekcije.</p>
+  </div>
+
+  <h3 id="literatura">Literatura</h3>
+  <ol class="literatura">
+    <li>Jahr, Fritz (1927.): „Bio-Ethik. Eine Umschau über die ethischen Beziehungen des Menschen zu Tier und Pflanze”, <em>Kosmos. Handweiser für Naturfreunde</em> 24 (1), str. 2&ndash;4.</li>
+    <li>Potter, Van Rensselaer (1970.): „Bioethics, the Science of Survival”, <em>Perspectives in Biology and Medicine</em> 14 (1), str. 127&ndash;153.</li>
+    <li>Potter, Van Rensselaer (1971.): <em>Bioethics: Bridge to the Future</em>. Englewood Cliffs: Prentice-Hall.</li>
+    <li>Potter, Van Rensselaer (1988.): <em>Global Bioethics: Building on the Leopold Legacy</em>. East Lansing: Michigan State University Press.</li>
+    <li>Jonas, Hans (1979.): <em>Das Prinzip Verantwortung. Versuch einer Ethik für die technologische Zivilisation</em>. Frankfurt am Main: Insel.</li>
+    <li>Čović, Ante (2004.): <em>Etika i bioetika. Razmišljanja na pragu bioetičke epohe</em>. Zagreb: Pergamena.</li>
+    <li>Čović, Ante; Hoffmann, Thomas Sören (ur.) (2007.): <em>Integrative Bioethik / Integrative Bioethics</em>. Sankt Augustin: Academia Verlag.</li>
+    <li>Muzur, Amir; Sass, Hans-Martin (ur.) (2012.): <em>Fritz Jahr and the Foundations of Global Bioethics: The Future of Integrative Bioethics</em>. Münster: LIT Verlag.</li>
+    <li>Beauchamp, Tom L.; Childress, James F. (1979.): <em>Principles of Biomedical Ethics</em>. New York: Oxford University Press.</li>
+    <li>Leopold, Aldo (1949.): <em>A Sand County Almanac</em>. New York: Oxford University Press.</li>
+  </ol>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 14 &middot; Četiri utemeljitelja bioetike &middot; Etika, 4. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+/* ---------- tko je to rekao ---------- */
+const tvrdnje = [
+  {t:"„Kantov zahtjev da prema čovjeku postupamo kao prema svrsi treba proširiti na svako živo biće.”", odg:"jahr",
+   obj:"Jahr, 1927. Bioetički imperativ je Kantova formula čovječnosti proširena na sve živo."},
+  {t:"„Prirodne znanosti i humanistika moraju se povezati jer je čovječanstvu potrebna nova mudrost za preživljavanje.”", odg:"potter",
+   obj:"Potter: bioetika kao most između biološkog znanja i ljudskih vrijednosti, „znanost o preživljavanju”."},
+  {t:"„Dosadašnja etika bila je etika bližnjega; tehnološka moć traži odgovornost za daleku budućnost.”", odg:"jonas",
+   obj:"Jonas, Načelo odgovornost (1979.): stara etika bila je etika istodobnosti i blizine."},
+  {t:"„O životu ne smije odlučivati samo jedna struka, nego susret znanstvenih i neznanstvenih perspektiva.”", odg:"covic",
+   obj:"Čović: pluriperspektivizam i integrativna bioetika."},
+  {t:"„Kad je u pitanju opstanak, lošoj prognozi treba dati prednost pred dobrom.”", odg:"jonas",
+   obj:"Jonas: prednost loše prognoze i heuristika straha."},
+  {t:"„Medicinska etika samo je dio bioetike; potrebna je globalna bioetika koja uključuje i ekologiju.”", odg:"potter",
+   obj:"Potter, Global Bioethics (1988.), na temelju Leopoldove etike zemlje."},
+  {t:"„Bioetika nije samo nova disciplina, nego znak nove epohe u kojoj je sam život postao ugrožen.”", odg:"covic",
+   obj:"Čović, Etika i bioetika: razmišljanja na pragu bioetičke epohe (2004.)."},
+  {t:"„Zapovijed ‘Ne ubij’ treba, koliko je moguće, primijeniti i na životinje i biljke.”", odg:"jahr",
+   obj:"Jahr, pastor i učitelj: spoj kršćanske etike, Kanta i biologije."}
+];
+const igra = document.getElementById('igra');
+const IZBORI = [['jahr','JAHR'],['potter','POTTER'],['jonas','JONAS'],['covic','ČOVIĆ']];
+let tocnihI = 0, odgovorenoI = 0;
+tvrdnje.forEach(x => {
+  const red = document.createElement('div');
+  red.className = 'tvrdnja';
+  red.innerHTML = '<div class="t">' + x.t + '</div><div class="gumbi tri">' +
+    IZBORI.map(p => '<button data-v="' + p[0] + '">' + p[1] + '</button>').join('') + '</div><div class="povratna"></div>';
+  igra.appendChild(red);
+  red.querySelectorAll('.gumbi button').forEach(b => b.addEventListener('click', () => {
+    if (red.dataset.gotovo) return; red.dataset.gotovo = "1";
+    b.classList.add('odabran');
+    const dobro = b.dataset.v === x.odg;
+    red.classList.add(dobro ? 'tocno' : 'netocno');
+    const p = red.querySelector('.povratna');
+    const naziv = IZBORI.find(i => i[0] === x.odg)[1];
+    p.innerHTML = (dobro ? '&#9989; Točno. ' : '&#10060; Zapravo je <strong>' + naziv + '</strong>. ') + x.obj;
+    p.classList.add('vidljiv');
+    odgovorenoI++; if (dobro) tocnihI++;
+    if (odgovorenoI === tvrdnje.length) document.getElementById('rez-igra').textContent = 'Rezultat: ' + tocnihI + ' / ' + tvrdnje.length +
+      (tocnihI === tvrdnje.length ? ' — odlično, četvoricu razlikuješ kao stari znanac.' : ' — pogledaj još jednom usporednu tablicu.');
+  }));
+});
+
+/* ---------- četiri leće ---------- */
+const lece = {
+  jahr:{n:"Fritz Jahr", t:"Komarac je živo biće i <em>načelno</em> svrha po sebi. Ali Jahr dodaje: <em>ako je moguće</em>. Kad je na drugoj strani život stotina tisuća djece, nije moguće postupati s komarcem kao sa svrhom. Ipak, Jahr bi tražio da to <strong>opravdamo</strong>, a ne da istrebljenje vrste shvatimo kao nešto obično. Smijemo li iskorijeniti cijelu vrstu, ili samo smanjiti njezinu štetnost?"},
+  potter:{n:"Van Rensselaer Potter", t:"Ovo je savršen Potterov slučaj: <strong>biološko znanje</strong> (genetika) susreće se s <strong>ljudskim vrijednostima</strong> (život djece, ekosustav). Kao znanstvenik bi pozdravio priliku, ali kao zagovornik <strong>globalne bioetike</strong> pitao bi što će nestanak komarca učiniti ribama, pticama i biljkama koje ovise o njemu. Preživljavanje čovječanstva ne smije ugroziti biotičku zajednicu (Leopold)."},
+  jonas:{n:"Hans Jonas", t:"Ključna riječ je <strong>nepovratno</strong>. Genski pogon ne može se povući, a posljedice sežu preko granica i generacija. Jonasova <strong>prednost loše prognoze</strong> traži krajnji oprez. Ali Jonas bi morao odgovoriti i na protupitanje: i nedjelovanje ima nepovratne posljedice, svake godine 600 000 mrtvih. Je li i to „trajnost istinski ljudskog života na Zemlji”?"},
+  covic:{n:"Ante Čović", t:"Odluku ne smiju donijeti samo genetičari i financijeri iz bogatih zemalja. <strong>Pluriperspektivno</strong> moraju se čuti liječnici, ekolozi, pravnici, filozofi, ali i <strong>zajednice u Africi</strong> koje to izravno pogađa, njihova kultura i vjerovanja. Integrativna bioetika tražila bi da se te perspektive povežu u zajedničku, obrazloženu odluku, a ne da jedna struka preglasa ostale."}
+};
+document.querySelectorAll('#lece button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#lece button').forEach(x => x.classList.remove('aktivan'));
+  b.classList.add('aktivan');
+  const l = lece[b.dataset.k];
+  document.getElementById('leca-izlaz').innerHTML = '<h3 style="margin-top:0">' + l.n + '</h3><p style="margin:0">' + l.t + '</p>';
+}));
+
+(function(){
+  const blok = document.getElementById('izbor-odluka'), izlaz = document.getElementById('odg-odluka');
+  const t = {
+    a:"<strong>Utilitaristički odgovor.</strong> Broj spašenih života je golem i stvaran, a rizici su nesigurni. Ali pazi: nepovratnost nije isto što i obični rizik. Jonas bi pitao jesi li siguran/sigurna da ne mijenjaš 600 000 mrtvih za neku drugu, nepredviđenu katastrofu. Jahr bi pitao je li dopušteno iskorijeniti vrstu, a ne samo zaštititi ljude od nje.",
+    b:"<strong>Jonasov odgovor.</strong> Dosljedno primjenjuješ prednost loše prognoze. Ali „dok se ne isključi” može značiti „nikad”, jer se nepovratna šteta rijetko može potpuno isključiti. Za to vrijeme umiru djeca. Tko snosi odgovornost za posljedice nedjelovanja? I tko o tome odlučuje: mi u Europi ili ljudi u Africi?",
+    c:"<strong>Integrativni odgovor.</strong> Spajaš više perspektiva: i spašavanje života i oprez, uz <strong>pristanak</strong> onih koje se to tiče. To je vrlo blizu onoga što predlaže Čovićeva integrativna bioetika, a i stvarna praksa projekata poput Target Malaria. Ostaje teško pitanje: genski pogon ne staje na granici. Mogu li jedna sela pristati u ime cijelog kontinenta?"
+  };
+  blok.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    blok.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+    b.classList.add('aktivan'); izlaz.innerHTML = t[b.dataset.k]; izlaz.classList.add('vidljiv');
+  }));
+})();
+
+/* ---------- kviz ---------- */
+const pitanja = [
+  {p:"Tko je prvi upotrijebio riječ „bioetika” i kada?",
+   o:["Van Rensselaer Potter, 1970.", "Fritz Jahr, 1927.", "Hans Jonas, 1979.", "Ante Čović, 2004."],
+   t:1, obj:"Jahr, 1927., u časopisu Kosmos. Potter ju je 1970. skovao ponovno, ne znajući za Jahra."},
+  {p:"Po čemu se Jahrov bioetički imperativ razlikuje od Kantova praktičnog imperativa?",
+   o:["Jahr odbacuje Kanta.", "Jahr poštovanje kao prema svrsi proširuje s čovjeka na svako živo biće.", "Jahr govori samo o biljkama.", "Nema razlike."],
+   t:1, obj:"Kant: čovječnost kao svrha. Jahr: svako živo biće, „načelno” i „ako je moguće”."},
+  {p:"Zašto Potter bioetiku naziva „mostom”?",
+   o:["Jer je bio inženjer.", "Jer povezuje biološko znanje i ljudske vrijednosti, te sadašnjost i budućnost.", "Jer povezuje SAD i Europu.", "Jer povezuje liječnika i pacijenta."],
+   t:1, obj:"Potter, Bioethics: Bridge to the Future (1971.), pod utjecajem Snowljevih „dviju kultura”."},
+  {p:"Na kojeg se ekološkog mislioca Potter oslanja u djelu Global Bioethics (1988.)?",
+   o:["Aldo Leopold", "Peter Singer", "Albert Schweitzer", "Rachel Carson"],
+   t:0, obj:"Podnaslov knjige glasi Building on the Leopold Legacy."},
+  {p:"Što prema Jonasu nedostaje svoj dosadašnjoj etici?",
+   o:["Vjera u Boga", "Odgovornost za daleke posljedice i buduće generacije", "Pravila za liječnike", "Logička dosljednost"],
+   t:1, obj:"Stara etika bila je etika bližnjega i sadašnjosti; moderna tehnika djeluje daleko u prostoru i vremenu."},
+  {p:"Koji je Jonasov pralik (uzor) svake odgovornosti?",
+   o:["Ugovor između građana", "Novorođenče", "Sudac", "Liječnik"],
+   t:1, obj:"Samo disanje novorođenčeta nalaže brigu: odgovornost kao odgovor na krhkost, a ne kao razmjena."},
+  {p:"Što je pluriperspektivizam u integrativnoj bioetici Ante Čovića?",
+   o:["Pravilo da odlučuje većina", "Susret i povezivanje znanstvenih i neznanstvenih perspektiva u raspravi o životu", "Primjena četiri načela biomedicinske etike", "Odbacivanje znanosti"],
+   t:1, obj:"Nijedna struka nema posljednju riječ; perspektive se povezuju (integriraju) uz posredovanje etike."},
+  {p:"Gdje se od 2002. održava središnji skup hrvatske integrativne bioetike?",
+   o:["U Dubrovniku", "Na Malom Lošinju (Lošinjski dani bioetike)", "U Rijeci", "U Osijeku"],
+   t:1, obj:"Lošinjske dane bioetike pokrenuo je Ante Čović. Rijeka je pak središte istraživanja Fritza Jahra."}
+];
+const kviz = document.getElementById('kviz-blok');
+let tocno = 0, rijeseno = 0;
+pitanja.forEach((q, i) => {
+  const blok = document.createElement('div'); blok.className = 'pitanje-blok';
+  let html = '<p class="tekst">' + (i+1) + '. ' + q.p + '</p><div class="opcije">';
+  q.o.forEach((opt, j) => { html += '<button data-j="' + j + '">' + opt + '</button>'; });
+  html += '</div><div class="objasnjenje">' + q.obj + '</div>';
+  blok.innerHTML = html; kviz.appendChild(blok);
+  blok.querySelectorAll('.opcije button').forEach(b => b.addEventListener('click', () => {
+    if (blok.dataset.gotovo) return; blok.dataset.gotovo = "1";
+    const j = Number(b.dataset.j);
+    if (j === q.t) { b.classList.add('tocno'); tocno++; }
+    else { b.classList.add('netocno'); blok.querySelectorAll('.opcije button')[q.t].classList.add('tocno'); }
+    blok.querySelector('.objasnjenje').classList.add('vidljiv'); rijeseno++;
+    if (rijeseno === pitanja.length) document.getElementById('rez-kviz').textContent = 'Rezultat: ' + tocno + ' / ' + pitanja.length +
+      (tocno === pitanja.length ? ' — izvrsno, spreman/spremna si za Lošinjske dane bioetike.' : ' — prođi još jednom odjeljke 2 do 5.');
+  }));
+});
+</script>
+
+</body>
+</html>
